@@ -1,5 +1,6 @@
 Every work that appears on the screen should not be hard coded in order to be able to supply translation.
 So the following steps are needed for every new word:
+
 1. Add a variable to ```ResourcesService``` class, try adding it to the closest related group.
 
 2. Use ```gettextCatalog``` to get the relevant string for this variable (see other variables in this class).  
