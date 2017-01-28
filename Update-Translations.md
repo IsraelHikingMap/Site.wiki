@@ -1,13 +1,30 @@
-Every work that appears on the screen should not be hard coded in order to be able to supply translation.
-So the following steps are needed for every new word:
+All text that appears on the screen must not be hard coded in order to able its translation.
 
-1. Add a variable to ```ResourcesService``` class, try adding it to the closest related group.
+The following steps are needed for every new text:
 
-2. Use ```gettextCatalog``` to get the relevant string for this variable (see other variables in this class).  
+1. Add a new variable to the ```ResourcesService``` class in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts). Try adding it to the closest related group.    
+For example:
+  ```javascript
+  public about: string;
+  ```
 
-3. Use this variable in the code (usually the HTML file) with angular: ```{{resources.newWord}}```
+2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts).. Use ```gettextCatalog``` with the default English to get the language-dependent value for this variable.    
+For example:
+  ```javascript
+  this.about = this.gettextCatalog.getString("About");
+  ```
 
-4. With Visual Studio's task runner use the Gulp task called: "extract_to_pot", this will update the .pot file in the translations folder under the ```IsraelHiking.Web``` project.
+3. Use this variable rather than the text itself in the code.   
+For example, using angular in an HTML file:
+  ```html
+  {{resources.about}}
+  ```
+or in TypeScript:
+  ```javascript
+  toastr.error($scope.resources.unableToLoadFromFile);
+  ````
+
+4. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce) and run the Gulp task called: "extract_to_pot", this will update the .pot file in the translations folder under the ```IsraelHiking.Web``` project.
 
 5. Upload the updated .pot file to [Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main)
 
