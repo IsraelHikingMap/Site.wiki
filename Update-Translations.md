@@ -8,7 +8,7 @@ For example:
   public about: string;
   ```
 
-2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts).. Use ```gettextCatalog``` with the default English to get the language-dependent value for this variable.    
+2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts). Use ```gettextCatalog``` with a representative English text to get the language-dependent value for this variable.    
 For example:
   ```javascript
   this.about = this.gettextCatalog.getString("About");
