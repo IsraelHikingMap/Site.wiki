@@ -1,6 +1,6 @@
-All text that appears on the screen must not be hard coded in order to able its translation.
+In order to enable translation of the site to different languages, text that appears on the screen should never be hard coded.
 
-The following steps are needed for every new text:
+The following steps are required for every new text:
 
 1. Add a new variable to the ```ResourcesService``` class in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts). Try adding it to the closest related group.    
 For example:
@@ -24,11 +24,24 @@ or in TypeScript:
   toastr.error($scope.resources.unableToLoadFromFile);
   ````
 
-4. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce) and run the "extract_to_pot" Gulp task in order to update the [IsrealHiking.Web/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/translations/IsraelHiking.pot) file.
+4. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), right-click "extract_to_pot" Gulp task and choose _Run_ in order to update the [IsrealHiking.Web/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/translations/IsraelHiking.pot) file:  
+<img width="157" src="https://cloud.githubusercontent.com/assets/1304610/22791243/60a9abea-eef1-11e6-93ec-d51fb564e6bc.png">
 
-5. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list, and upload the updated [IsrealHiking.Web/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/translations/IsraelHiking.pot) file:  
-<img width="581" alt="2017-01-29 00_43_38-zanata_ version - israelhiking_main" src="https://cloud.githubusercontent.com/assets/1304610/22400398/25ddbcba-e5bc-11e6-83f3-a5370ddbf0eb.png">
+5. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list,
+<img width="581" src="https://cloud.githubusercontent.com/assets/1304610/22400398/25ddbcba-e5bc-11e6-83f3-a5370ddbf0eb.png">  
 
-6. Translate using Zanata UI and download the .po file to the same translations folder with the relevant language as the file name (i.e. en-US.po for English and he.po as Hebrew).
+6. Add the updated ```IsrealHiking.Web\translations\IsraelHiking.pot``` file,  
+<img width="321" src="https://cloud.githubusercontent.com/assets/1304610/22791418/f857aaf0-eef1-11e6-8d96-4f985b97e817.png">  
+and upload it.   
+<img width="320" src="https://cloud.githubusercontent.com/assets/1304610/22791708/fb780c92-eef2-11e6-9ee2-ae26f894987e.png">
 
-7. Run "compile_translations" Gulp task which will create a counter .json file for .po files. upload these files to the site and/or to github.
+7. Translate using Zanata UI to both English and Hebrew. You may want to select the _Incomplete_ checkbox.
+
+8. Go to Zanata's _Main_ page and select _Languages_. For each language and download its .po file to the ```IsrealHiking.Web\translations``` folder  
+<img width="554" src="https://cloud.githubusercontent.com/assets/1304610/22792691/437e10a6-eef6-11e6-8168-909ce1d9bd4b.png">  
+Save the English translation to ```en-US.po``` and the Hebrew translation to ```he.po```.
+
+9. Run "compile_translations" Gulp task which will create new ```en-US.json``` and ```he.json``` files.  
+<img width="157" src="https://cloud.githubusercontent.com/assets/1304610/22793227/e54f6c4e-eef7-11e6-8354-0e8b6097630b.png">
+
+10. Commit these files to Github and/or upload them to the site.
