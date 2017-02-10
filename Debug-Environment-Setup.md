@@ -5,6 +5,7 @@ The [setup instructions](/IsraelHikingMap/Site/blob/master/README.md#setting-up-
 * [Map Tiles](#map-tiles)
   * [External Tiles](#external-tiles)
   * [Local Tiles](#local-tiles)
+* [Graphhopper and Elastic Search](graphhopper-and-elastic-search)
 
 ## Map Tiles
 The tiles are external to this repository. Therefore, without additional setup, only Google Earth imagery can be seen. If needed, the Hiking and Biking tiles can be setup using external or local sources.
@@ -41,3 +42,7 @@ An alternative way to create the symbolic links is the excellent [Link Shell Ext
 ![](http://schinagl.priv.at/nt/hardlinkshellext/submenue.png)
 
 The extension also supports Hardlinks, Junctions, Volume Mountpoints, and several ways of using them for copying directory trees.
+
+##Graphhopper and Elastic Search
+
+To be completed
