@@ -3,13 +3,13 @@ In order to enable translation of the site to different languages, text that app
 
 The following steps are required for every new text:
 
-1. Add a new variable to the ```ResourcesService``` class in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts). Try adding it to the closest related group.    
+1. Add a new variable to the ```ResourcesService``` class in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/services/ResourcesService.ts). Try adding it to the closest related group.    
 For example:
     ```javascript
     public about: string;
     ```
 
-2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/services/ResourcesService.ts). Use ```gettextCatalog``` with a representative English text to get the language-dependent value for this variable.    
+2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/services/ResourcesService.ts). Use ```gettextCatalog``` with a representative English text to get the language-dependent value for this variable.    
 For example:
     ```javascript
     this.about = this.gettextCatalog.getString("About");
@@ -26,7 +26,7 @@ For example, using angular in an HTML file:
     ````
 ### Uploading texts for translation to Zanata
 
-1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), right-click "extract_to_pot" Gulp task and choose _Run_ in order to update the [IsrealHiking.Web/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/translations/IsraelHiking.pot) file:
+1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), right-click "extract_to_pot" Gulp task and choose _Run_ in order to update the [IsrealHiking.Web/wwwroot/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/translations/IsraelHiking.pot) file:
 
     <img width="157" src="https://cloud.githubusercontent.com/assets/1304610/22791243/60a9abea-eef1-11e6-93ec-d51fb564e6bc.png">
 
