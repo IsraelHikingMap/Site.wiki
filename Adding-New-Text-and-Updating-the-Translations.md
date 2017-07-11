@@ -30,11 +30,11 @@ For example, using angular in an HTML file:
 
     <img width="157" src="https://cloud.githubusercontent.com/assets/1304610/22791243/60a9abea-eef1-11e6-93ec-d51fb564e6bc.png">
 
-5. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list,
+2. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list,
 
     <img width="581" src="https://cloud.githubusercontent.com/assets/1304610/22400398/25ddbcba-e5bc-11e6-83f3-a5370ddbf0eb.png">
 
-6. Add the updated ```IsraelHiking.Web\translations\IsraelHiking.pot``` file,
+3. Add the updated ```IsraelHiking.Web\translations\IsraelHiking.pot``` file,
 
     <img width="321" src="https://cloud.githubusercontent.com/assets/1304610/22791418/f857aaf0-eef1-11e6-8d96-4f985b97e817.png">
 
@@ -42,7 +42,19 @@ For example, using angular in an HTML file:
 
     <img width="320" src="https://cloud.githubusercontent.com/assets/1304610/22791708/fb780c92-eef2-11e6-9ee2-ae26f894987e.png">
 
-7. The new texts can now be translated using Zanata UI. You may want to select the _Incomplete_ checkbox to view just that texts that were not translated yet.
+4. The new texts can now be translated using Zanata UI. You may want to select the _Incomplete_ checkbox to view just that texts that were not translated yet.
+
+### Translating and updating texts on Zanata
+
+1. Go to the [Languages list on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/documents?docId=IsraelHiking)
+
+2. Select the language you want to update and login, if needed.
+
+3. Select the `IsraelHiking` document.
+
+4. For untranslated text mark the "Incomplete" checkbox, or use the search box to find the text to be translated.
+
+5. Type the translated text and save it with Ctrl-Enter.
 
 ### Downloading translated texts from Zanata
 
