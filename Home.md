@@ -7,3 +7,4 @@ For basic documentation of the project, please see the [README](/IsraelHikingMap
 Tutorials:
 * [Adding New Text and Updating the Translations](https://github.com/IsraelHikingMap/Site/wiki/Adding-New-Text-and-Updating-the-Translations)
 * [Debug Environment Setup](Debug-Environment-Setup)
+* [Update Database Scheme](Update Database Scheme) 
