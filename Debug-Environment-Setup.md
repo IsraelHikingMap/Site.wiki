@@ -5,9 +5,9 @@ The [setup instructions](/IsraelHikingMap/Site/blob/master/README.md#setting-up-
 * [Map Tiles](#map-tiles)
   * [External Tiles](#external-tiles)
   * [Local Tiles](#local-tiles)
-* [Graphhopper and Elastic Search](graphhopper-and-elastic-search)
-* [Angular web UI](angular)
-* [Tests](tests)
+* [Graphhopper and Elastic Search](#graphhopper-and-elastic-search)
+* [Angular web UI](#angular)
+* [Tests](#tests)
 ## Map Tiles
 The tiles are external to this repository. Therefore, without additional setup, only Google Earth imagery can be seen. If needed, the Hiking and Biking tiles can be setup using external or local sources.
 
@@ -69,7 +69,7 @@ Do not run it inside Visual Studio as package manager can't stop this process an
   * An error will be returned after a while but this is due to timeout, the update of the database will be running for about 20 minutes
   * Once completed (can be seen in the logs under `IsraelHiking.Web\Logs\Site-<date>`) the server is ready!
 
-##Tests
+## Tests
 
 * To run UI tests use `ng test` in `IsraelHiking.Web` folder
 * To run server tests use Visual Studio's Test Explorer window.
