@@ -3,13 +3,13 @@ In order to enable translation of the site to different languages, text that app
 
 The following steps are required for every new text:
 
-1. Add a new variable to the ```ResourcesService``` class in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/services/ResourcesService.ts). Try adding it to the closest related group.    
+1. Add a new variable to the `ResourcesService` class in `services`. Try adding it to the closest related group.    
 For example:
     ```javascript
     public about: string;
     ```
 
-2. Add an assignment of text to the new variable in the ```setLanguage``` method in [services/ResourcesService.ts](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/services/ResourcesService.ts). Use ```gettextCatalog``` with a representative English text to get the language-dependent value for this variable.    
+2. Add an assignment of text to the new variable in the `setLanguage` method in `ResourcesService`. Use `gettextCatalog` with a representative English text to get the language-dependent value for this variable.    
 For example:
     ```javascript
     this.about = this.gettextCatalog.getString("About");
@@ -22,19 +22,34 @@ For example, using angular in an HTML file:
     ```
     or in TypeScript:
     ```javascript
-    toastr.error($scope.resources.unableToLoadFromFile);
+    toastr.error(this.resources.about);
     ````
-### Uploading texts for translation to Zanata
+### Translate in Zanata
 
-1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), right-click "extract_to_pot" Gulp task and choose _Run_ in order to update the [IsrealHiking.Web/wwwroot/translations/IsraelHiking.pot](https://github.com/IsraelHikingMap/Site/blob/master/IsrealHiking.Web/wwwroot/translations/IsraelHiking.pot) file:
+Important Note: Make sure you have a nonPublic.json file that contains the following fields:
+```
+{
+        ...
+	"zanataUserName": "your-zanata-user-name",
+	"zanataApiKey": "api-key-from-zanata"
+}
+```
 
-    <img width="157" src="https://cloud.githubusercontent.com/assets/1304610/22791243/60a9abea-eef1-11e6-93ec-d51fb564e6bc.png">
+1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), double-click "1_start_translating" Gulp task - this will extract the translation, upload a pot file and open two browser tabs with the missing translations.
 
-2. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list,
+2. When translation is complete double click "2_after_translation_finished" Gulp taks - this will download the needed files and convert them to json.
+
+3. Commit these files to Github and/or upload them to the site.
+
+## ONLY IN CASE OF FAILURE
+
+### Translate in Zanata
+
+1. Go to the [project Setting page on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/settings/documents), login if needed, open the "Documents" list,
 
     <img width="581" src="https://cloud.githubusercontent.com/assets/1304610/22400398/25ddbcba-e5bc-11e6-83f3-a5370ddbf0eb.png">
 
-3. Add the updated ```IsraelHiking.Web\translations\IsraelHiking.pot``` file,
+2. Add the updated ```IsraelHiking.Web\translations\IsraelHiking.pot``` file,
 
     <img width="321" src="https://cloud.githubusercontent.com/assets/1304610/22791418/f857aaf0-eef1-11e6-8d96-4f985b97e817.png">
 
@@ -42,7 +57,7 @@ For example, using angular in an HTML file:
 
     <img width="320" src="https://cloud.githubusercontent.com/assets/1304610/22791708/fb780c92-eef2-11e6-9ee2-ae26f894987e.png">
 
-4. The new texts can now be translated using Zanata UI. You may want to select the _Incomplete_ checkbox to view just that texts that were not translated yet.
+3. The new texts can now be translated using Zanata UI. You may want to select the _Incomplete_ checkbox to view just that texts that were not translated yet.
 
 ### Translating and updating texts on Zanata
 
