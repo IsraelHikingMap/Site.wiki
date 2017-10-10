@@ -35,9 +35,9 @@ Important Note: Make sure you have a nonPublic.json file that contains the follo
 }
 ```
 
-1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), double-click "1_start_translating" Gulp task - this will extract the translation, upload a pot file and open two browser tabs with the missing translations.
+1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), double-click `1_start_translating` Gulp task - this will extract the translations, upload a pot file and open two browser tabs with the missing translations.
 
-2. When translation is complete double click "2_after_translation_finished" Gulp taks - this will download the needed files and convert them to json.
+2. When translation is complete double-click `2_after_translation_finished` Gulp task - this will download the needed files and convert them to json.
 
 3. Commit these files to Github and/or upload them to the site.
 
