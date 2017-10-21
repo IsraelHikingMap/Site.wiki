@@ -51,7 +51,7 @@ The extension also supports Hardlinks, Junctions, Volume Mountpoints, and severa
 * In Package Manager Console (at the bottom pane)
   * Type the following commands at the `PM>` prompt to start the search and routing servers. Alternatively, you may set them as a service
   ```
-  cd IsraelHiking.Web\bin\Debug\netcoreapp1.1
+  cd IsraelHiking.Web\bin\Debug\netcoreapp2.0
   Start-Process -WindowStyle Minimized ElasticSearch\ElasticSearch.cmd
   Start-Process -WindowStyle Minimized GraphHopper\GraphHopper.cmd
   ```
@@ -62,12 +62,14 @@ In order to regenerate the client code on every change use the following command
 This will keep the `wwwroot` typescript transpiled files up-to-date so you can change the code and instantly see the changes.
 Do not run it inside Visual Studio as package manager can't stop this process and the terminal will become unusable.
 
+## OSM data update
+
 * Press F5 to start the server. A browser window will be opened for you
 * Surf to `localhost:<port>/swagger/` and you should be presented with the API of the site
   * Expand the POST under Update
   * Select the relevant osm.pbf file and click try it out!
   * An error will be returned after a while but this is due to timeout, the update of the database will be running for about 20 minutes
-  * Once completed (can be seen in the logs under `IsraelHiking.Web\Logs\Site-<date>`) the server is ready!
+  * Once completed (can be seen in the logs under `IsraelHiking.Web\Debug\...\Logs\Site-<date>`) the server is ready!
 
 ## Tests
 
