@@ -3,7 +3,7 @@ In order to enable translation of the site to different languages, text that app
 
 The following steps are required for every new text:
 
-1. Add a new variable to the `ResourcesService` class in [`IsraelHiking.Web\sources\application\services\resources.service.ts`](https://github.com/IsraelHikingMap/Site/blob/master/IsraelHiking.Web/sources/application/services/resources.service.ts). Try adding it to the closest related group.    
+1. Add a new variable to the `ResourcesService` class in `IsraelHiking.Web\sources\application\services\resources.service.ts`. Try adding it to the closest related group.    
 For example:
     ```javascript
     public about: string;
