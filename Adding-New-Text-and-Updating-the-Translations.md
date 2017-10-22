@@ -26,7 +26,7 @@ For example, using angular in an HTML file:
     ````
 ### Translate in Zanata
 
-Important Note: Make sure you have a nonPublic.json file that contains the following fields:
+Important Note: Make sure you have a secrets.json file that contains the following fields (See the [readme](https://github.com/IsraelHikingMap/Site#setting-up-the-project-for-development) on how to find/open the file):
 ```
 {
         ...
