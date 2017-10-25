@@ -52,7 +52,7 @@ The extension also supports Hardlinks, Junctions, Volume Mountpoints, and severa
   * Type the following commands at the `PM>` prompt to start the search and routing servers. Alternatively, you may set them as a service
   ```
   cd IsraelHiking.Web\bin\Debug\netcoreapp2.0
-  Start-Process -WindowStyle Minimized ElasticSearch\ElasticSearch.cmd
+  Start-Process -WindowStyle Minimized ElasticSearch\bin\Elasticsearch.bat
   Start-Process -WindowStyle Minimized GraphHopper\GraphHopper.cmd
   ```
 ## Angular
