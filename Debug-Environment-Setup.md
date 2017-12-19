@@ -1,5 +1,7 @@
 The [setup instructions](/IsraelHikingMap/Site/blob/master/README.md#setting-up-the-project-for-development) are enabling the build of the project and some debugging. Full debugging of the site requires additional settings.
 
+For easy nesting of file in Visual Studio follow the changes describe in the [following comment](https://github.com/aspnet/Tooling/issues/889#issuecomment-326766217).
+
 ## Contents
 
 * [Map Tiles](#map-tiles)
