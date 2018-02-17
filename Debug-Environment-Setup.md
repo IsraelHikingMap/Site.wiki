@@ -60,7 +60,7 @@ The extension also supports Hardlinks, Junctions, Volume Mountpoints, and severa
 ## Angular
 
 In order to regenerate the client code on every change use the following command inside `IsraelHiking.Web` folder:
-`ng build -w`
+`npm run-script build -- -w`
 This will keep the `wwwroot` typescript transpiled files up-to-date so you can change the code and instantly see the changes.
 Do not run it inside Visual Studio as package manager can't stop this process and the terminal will become unusable.
 
@@ -69,12 +69,12 @@ Do not run it inside Visual Studio as package manager can't stop this process an
 * Press F5 to start the server. A browser window will be opened for you
 * Surf to `localhost:<port>/swagger/` and you should be presented with the API of the site
   * Expand the POST under Update
-  * Select the relevant osm.pbf file and click try it out!
+  * Select the relevant configuration and click try it out!
   * An error will be returned after a while but this is due to timeout, the update of the database will be running for about 20 minutes
   * Once completed (can be seen in the logs under `IsraelHiking.Web\Debug\...\Logs\Site-<date>`) the server is ready!
 
 ## Tests
 
-* To run UI tests use `ng test` in `IsraelHiking.Web` folder
+* To run UI tests use `npm run-script test` in `IsraelHiking.Web` folder
 * To run server tests use Visual Studio's Test Explorer window.
 
