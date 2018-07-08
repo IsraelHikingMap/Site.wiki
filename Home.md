@@ -8,3 +8,4 @@ Tutorials:
 * [Adding New Text and Updating the Translations](Adding-New-Text-and-Updating-the-Translations)
 * [Debug Environment Setup](Debug-Environment-Setup)
 * [Candidates Algorithm](https://github.com/IsraelHikingMap/Site/wiki/Candidates-algorithm:-find-unmapped-routes) - details on how this algorithm works.
+* [Creating a release version and deploying it](Release-and-Deploy)
