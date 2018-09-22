@@ -58,9 +58,8 @@ The extension also supports Hardlinks, Junctions, Volume Mountpoints, and severa
   Start-Process -WindowStyle Minimized GraphHopper\GraphHopper.cmd
   ```
 ## Angular
-
 In order to regenerate the client code on every change use the following command inside `IsraelHiking.Web` folder:
-`npm run-script build -- -w`
+`npm run build -- --watch`
 This will keep the `wwwroot` typescript transpiled files up-to-date so you can change the code and instantly see the changes.
 Do not run it inside Visual Studio as package manager can't stop this process and the terminal will become unusable.
 
