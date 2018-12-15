@@ -22,7 +22,7 @@ For example, using angular in an HTML file:
     ```
     or in TypeScript:
     ```javascript
-    toastr.error(this.resources.about);
+    toastService.error(this.resources.about);
     ````
 ### Translate in Zanata
 
@@ -35,11 +35,11 @@ Important Note: Make sure you have a secrets.json file that contains the followi
 }
 ```
 
-1. Open Visual Studio's Task Runner Explorer (Ctrl+Alt+Bkspce), double-click `1_start_translating` Gulp task - this will extract the translations, upload a pot file and open two browser tabs with the missing translations.
+1. Open Visual Studio's Package Manager and type `npm run 1-upload` - this will extract the translations, upload a pot file and open the browser in the zanata project address. Note: make sure to run `npm install prior to this run` and make sure you are in the `IsraelHiking.Web` folder.
 
-2. When translation is complete double-click `2_after_translation_finished` Gulp task - this will download the needed files and convert them to json.
+2. When translation is complete type `npm run 2-download` - this will download the needed files and convert them to JSON.
 
-3. Commit these files to Github and/or upload them to the site.
+3. Commit these files to Github (.pot, .json) and/or upload them to the site.
 
 ## ONLY IN CASE OF FAILURE
 
