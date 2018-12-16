@@ -39,9 +39,9 @@ Important Note: Make sure you have a secrets.json file that contains the followi
 
 2. Run `npm install` 
 
-3. Run `npm run 1-upload`. After extracting the translations and uploading an updated pot file to the [IsraelHiking Zanata project](https://translate.zanata.org/iteration/view/IsraelHiking/Main/documents?docId=IsraelHiking).
+3. Run `npm run 1-upload` to extract the required translations and upload an updated pot file to the [IsraelHiking Zanata project](https://translate.zanata.org/iteration/view/IsraelHiking/Main/documents?docId=IsraelHiking).
 
-4. Your browser will show two new tabs containing the untranslated words in Hebrew and English.
+4. After a successful upload, your browser will show two new tabs containing the untranslated words in Hebrew and English.
 
 5. Translate the remaining phrases in both languages and save each one with Ctrl-Enter. 
 
