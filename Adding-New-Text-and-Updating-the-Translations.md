@@ -35,21 +35,21 @@ Important Note: Make sure you have a secrets.json file that contains the followi
 }
 ```
 
-1. Open command prompt and type `npm run 1-upload` - this will extract the translations, upload a pot file and open the browser in the zanata project address. Note: make sure to run `npm install` prior to this run and make sure you are in the `IsraelHiking.Web` folder.
+1. Open command prompt and change to the `IsraelHiking.Web` folder. 
 
-2. A browser will open, but you can also go to the [Languages list on Zanata](https://translate.zanata.org/iteration/view/IsraelHiking/Main/documents?docId=IsraelHiking)
+2. Run `npm install` 
 
-3. Select the language you want to update and login, if needed.
+3. Run `npm run 1-upload`. After extracting the translations and uploading an updated pot file to the [IsraelHiking Zanata project](https://translate.zanata.org/iteration/view/IsraelHiking/Main/documents?docId=IsraelHiking).
 
-4. Select the `IsraelHiking` document.
+4. Your browser will show two new tabs containing the untranslated words in Hebrew and English.
 
-5. For untranslated text mark the "Incomplete" checkbox, or use the search box to find the text to be translated.
+5. Translate the remaining phrases in both languages and save each one with Ctrl-Enter. 
 
-6. Type the translated text and save it with Ctrl-Enter.
+6. You may also improve the existing translations by clearing the "Incomplete" checkbox. Specific phrases can be found using the search box.
 
 7. When translation is complete type `npm run 2-download` - this will download the needed files and convert them to JSON.
 
-8. Commit these files to Github (.pot, .json) and/or upload them to the site.
+8. Commit the translation files to Github (`IsraelHiking.pot`, `he.json`, and `en-US.json` in teh `IsraelHiking.Web\sources\translations` folder).
 
 ### Manually uploading a pot file to Zanata
 
