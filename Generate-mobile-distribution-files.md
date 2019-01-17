@@ -24,4 +24,4 @@ In order to generate android apk file the following steps should be taken:
    * `cordova platform add ios`
    * `cordova build ios --release --no-telemetry`
 
- Additional info [here](https://cordova.apache.org/docs/en/5.1.1/guide/platforms/ios/index.html) 
+ Additional info [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html) 
