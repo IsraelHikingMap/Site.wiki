@@ -18,6 +18,9 @@ In order to generate android apk file the following steps should be taken:
  * double click the xip file, it will extract the xCode app
  * drag it to applications 
  * Go to `IsraelHiking.Web` folder and run using the command line:
-   * `sudo npm install cordova -g`
-   * `cordova platform add osx`
-   * `cordova build osx --release --no-telemetry`
+   * `sudo npm install -g cordova`
+   * `sudo npm install -g ios-sim`
+   * `sudo npm install -g ios-deploy --unsafe-perm=true`
+   * `cordova platform add ios`
+   * `cordova build isx --release --no-telemetry`
+ Additional info [here](https://cordova.apache.org/docs/en/5.1.1/guide/platforms/ios/index.html) 
