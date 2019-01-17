@@ -22,5 +22,6 @@ In order to generate android apk file the following steps should be taken:
    * `sudo npm install -g ios-sim`
    * `sudo npm install -g ios-deploy --unsafe-perm=true`
    * `cordova platform add ios`
-   * `cordova build isx --release --no-telemetry`
+   * `cordova build ios --release --no-telemetry`
+
  Additional info [here](https://cordova.apache.org/docs/en/5.1.1/guide/platforms/ios/index.html) 
