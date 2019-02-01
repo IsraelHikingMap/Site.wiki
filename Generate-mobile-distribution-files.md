@@ -17,8 +17,11 @@ In order to generate android apk file the following steps should be taken:
    * `npm run build -- -c android`
    * `cordova platform add ios`
    * open xcode and look for the xcodeproj inside `platform\ios`
-   * Select 
-   * `cordova build ios --device --release --no-telemetry`
+   * Select "Generic iOS device" as a target
+   * Click product &rarr; archive
+   * The build might fail - to overcome it - click the roor node - Israel Hiking Map
+   * Under General uncheck automatic manage signing and recheck it again
+   * Click product &rarr; archive again
 
 Additional info [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html) 
 And more accurate [here](https://instabug.com/blog/how-to-submit-app-to-app-store/)
