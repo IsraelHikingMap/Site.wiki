@@ -14,7 +14,11 @@ In order to generate android apk file the following steps should be taken:
  * Make sure to setup the environment using [this article](Setup-iOS-environment)
  * [Optional] `sudo npm install cordova -g` - this will install cordova cli tools globally to allow developing stuff related to cordova.
  * Go to `IsraelHiking.Web` folder and run using the command line:
+   * `npm run build -- -c android`
    * `cordova platform add ios`
+   * open xcode and look for the xcodeproj inside `platform\ios`
+   * Select 
    * `cordova build ios --device --release --no-telemetry`
 
- Additional info [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html) 
+Additional info [here](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html) 
+And more accurate [here](https://instabug.com/blog/how-to-submit-app-to-app-store/)
