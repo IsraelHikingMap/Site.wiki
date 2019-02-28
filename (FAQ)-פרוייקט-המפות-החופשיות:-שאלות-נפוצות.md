@@ -51,7 +51,6 @@ https://israelhiking.osm.org.il
 מפות האופניים והשבילים מופיעות ב-
 [OruxMaps](https://play.google.com/store/apps/details?id=com.orux.oruxmapsDonate&hl=en),
 [LocusMap](https://play.google.com/store/apps/details?id=menion.android.locus&hl=en)
-וב-[Off-Road](https://play.google.com/store/apps/details?id=com.myadventure.myadventure&hl=en).
 מפת השבילים בלבד מופיעה ב-
 [Trailze](https://play.google.com/store/apps/details?id=com.trailze.client&hl=en)
 וגרסה ישנה של מפת השבילים מופיעה 
@@ -74,9 +73,7 @@ https://israelhiking.osm.org.il
 ### מאיפה אפשר להוריד מפות לשימוש ללא רשת (offline)?
 אפשר להוריד מפות עבור היישומים OruxMaps  ו- LocusMap על ידי גלישה ממכשיר אנדרואיד שבו כבר הותקן היישום לכתובת:
 
-https://israelhiking.osm.org.il/#/?download
-
-ליישום Off-Road  אפשר להוריד מתוך היישום.
+https://israelhiking.osm.org.il/download/
 
 ### איך מוסיפים או משנים פרטים לא נכונים במפה?
 נרשמים לאתר OSM ומתחילים לערוך את המפה. הסברים נוספים בסרטונים שהכין הלל יקיר: 
@@ -121,8 +118,8 @@ https://israelhiking.osm.org.il/#/?download
 קיימים אתרים ותוכנות שלא תומכים בגרסאות חדשות יותר של פורמט המסלולים (GPX). במקרה כזה שמרו את המסלול בפורמט Single track GPX תחת ”שמירה בשם...“.
 
 ### האם אתם מתכננים להוציא אפליקציה משלכם?
-השוק רווי באפליקציות טובות, לא מתכננים כזו בעתיד הנראה לעין. 
-אנחנו מקיימים שיתוף פעולה עם מפתחי האפליקציה הישראלית off-road ונשקול בחיוב שת“פים נוספים.
+היא נמצאת כרגע בביטא לאנדרואיד ואנחנו עובדים על אחת לאייפון:
+https://play.google.com/store/apps/details?id=il.org.osm.israelhiking
 
 ### האם אפשר לקבל את נתוני הגובה (DEM) שבהם אתם משתמשים?
 נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל. קבצים בפורמט hgt זמינים
