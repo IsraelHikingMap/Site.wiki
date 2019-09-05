@@ -11,3 +11,4 @@ Tutorials:
 * [Creating a release version and deploying it](Release-and-Deploy)
 * [Setup iOS environment](Setup-iOS-environment)
 * [Generate mobile distribution files](Generate-mobile-distribution-files)
+* [Attribution](Attribution)
