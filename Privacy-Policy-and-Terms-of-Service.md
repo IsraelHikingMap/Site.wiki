@@ -73,4 +73,5 @@ If you would like to contact us to understand more about this Agreement or wish 
 This document was last updated on March 18, 2020
 
 
-# Policy was created with https://www.WebsitePolicies.com
+
+Policy was created with the help of https://www.WebsitePolicies.com
