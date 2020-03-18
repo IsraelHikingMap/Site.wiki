@@ -30,7 +30,7 @@ We reserve the right to modify this Agreement or its policies relating to the Mo
 
 You acknowledge that you have read this Agreement and agree to all its terms and conditions. By using the Mobile Application or its Services you agree to be bound by this Agreement. If you do not agree to abide by the terms of this Agreement, you are not authorized to use or access the Mobile Application and its Services.
 
-# # Privacy Policy
+# Privacy Policy
 
 Israel Hiking Map built the Israel Hiking Map app as a free service with an optional paid subscription for off-line maps. All other services provided by Israel Hiking Map are at no cost and are intended for use as is.
 This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if they decided to use our Services.
