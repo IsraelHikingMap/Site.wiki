@@ -12,3 +12,4 @@ Tutorials:
 * [Setup iOS environment](Setup-iOS-environment)
 * [Generate mobile distribution files](Generate-mobile-distribution-files)
 * [Attribution](Attribution)
+* [Privacy Policy and Terms of Service](Privacy-Policy-and-Terms-of-Service)
