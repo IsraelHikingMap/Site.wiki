@@ -24,7 +24,7 @@ To the fullest extent permitted by applicable law, in no event will Israel Hikin
 
 Changes and amendments
 
-We reserve the right to modify this Agreement or its policies relating to the Mobile Application or Services at any time, effective upon posting of an updated version of this Agreement in the Mobile Application. When we do, we will revise the updated date at the bottom of this page. Continued use of the Mobile Application after any such changes shall constitute your consent to such changes. Policy was created with https://www.WebsitePolicies.com
+We reserve the right to modify this Agreement or its policies relating to the Mobile Application or Services at any time, effective upon posting of an updated version of this Agreement in the Mobile Application. When we do, we will revise the updated date at the bottom of this page. Continued use of the Mobile Application after any such changes shall constitute your consent to such changes. 
 
 Acceptance of these terms
 
@@ -71,3 +71,6 @@ Contacting us
 If you would like to contact us to understand more about this Agreement or wish to contact us concerning any matter relating to it, you may send an email to israelhikingmap@gmail.com
 
 This document was last updated on March 18, 2020
+
+
+# Policy was created with https://www.WebsitePolicies.com
