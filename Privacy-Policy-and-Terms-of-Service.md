@@ -112,13 +112,17 @@ We recognize the need to provide further privacy protections with respect to Per
 
 We may disclose information about you to our affiliates for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to our affiliates will be treated by those affiliates in accordance with the terms of this Privacy Policy.
 
-We may disclose information about you to OpenStreetMap for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to OpenStreetMap will be treated in accordance its Privacy Policy.
-
-We may disclose information about you to Wikimedia for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to Wikimedia will be treated in accordance its Privacy Policy.
-
 ## Links to other mobile applications
 
 Our Mobile Application contains links to other mobile applications that are not owned or controlled by us. Please be aware that we are not responsible for the privacy practices of such other mobile applications or third-parties. We encourage you to be aware when you leave our Mobile Application and to read the privacy statements of each and every mobile application that may collect Personal Information.
+
+## OpenStreetMap
+
+We may disclose information about you to OpenStreetMap for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to OpenStreetMap will be treated in accordance its Privacy Policy.
+
+## Wikimedia Commons
+
+We may disclose information about you to Wikimedia Commons for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to Wikimedia will be treated in accordance its Privacy Policy.
 
 ## Information security
 
