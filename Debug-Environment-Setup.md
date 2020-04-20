@@ -47,16 +47,10 @@ An alternative way to create the symbolic links is the excellent [Link Shell Ext
 The extension also supports Hardlinks, Junctions, Volume Mountpoints, and several ways of using them for copying directory trees.
 
 ## Graphhopper and Elastic Search
+* Open powershell or any commnad prompt in the root folder - this will make sure the following services are always up and runnning, even after restart.
+* Run `docker-compose up -d graphhopper`
+* Run `docker-compose up -d elasticsearch`
 
-* Open Visual Studio
-* Open `IsraelHiking.sln`. You may use _File &rarr; Recent Projects and Solutions_
-* In Package Manager Console (at the bottom pane)
-  * Type the following commands at the `PM>` prompt to start the search and routing servers. Alternatively, you may set them as a service
-  ```
-  cd IsraelHiking.Web\bin\Debug\netcoreapp3.0
-  Start-Process -WindowStyle Minimized ElasticSearch\bin\Elasticsearch.bat
-  Start-Process -WindowStyle Minimized GraphHopper\GraphHopper.cmd
-  ```
 ## Angular
 In order to regenerate the client code on every change use the following command inside `IsraelHiking.Web` folder:
 `npm run build -- --watch`
