@@ -17,6 +17,7 @@ In personal priority order
 1. How to prioritize Github issues (Offline features is a good example)
 1. What should be in this wiki
 1. When can an issue be closed
+1. How to solve UX discussions
 1. Marketing presence - facebook, blog, tutorials/presentations
 1. files usage, also related to terminology changes and iOS files ([#1227](https://github.com/IsraelHikingMap/Site/issues/1227))
 1. App: Hide the buttons when not in use ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
