@@ -1,6 +1,6 @@
 #### Requested by Zeev
 In personal priority order
-1. Terminology change: share/save/save-as -> save/export/export-as [(#1232)](https://github.com/IsraelHikingMap/Site/issues/1232)
+1. Terminology change: share/save/save-as -> save/export/export-as ([#1232](https://github.com/IsraelHikingMap/Site/issues/1232))
 1. Ability to add/edit gates/barriers and drinking water from the site and app
 1. Reading and and writing track/route files w/o network connectivity
 1. Creating and editing public POIs w/o network connectivity
@@ -18,7 +18,7 @@ In personal priority order
 1. What should be in this wiki
 1. When can an issue be closed
 1. Marketing presence - facebook, blog, tutorials/presentations
-1. files usage, also related to terminology changes and iOS files [(#1227)](https://github.com/IsraelHikingMap/Site/issues/1227)
-1. App: Hide the buttons when not in use [(#1180)](https://github.com/IsraelHikingMap/Site/issues/1180)
+1. files usage, also related to terminology changes and iOS files ([#1227](https://github.com/IsraelHikingMap/Site/issues/1227))
+1. App: Hide the buttons when not in use ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
 1. Stop supporting some file formats in the app - twl for example - related to offline files usage
-1. Show impact on route while its format dialog is open [(#1157)](https://github.com/IsraelHikingMap/Site/issues/1157)
+1. Show impact on route while its format dialog is open ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
