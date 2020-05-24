@@ -1,6 +1,6 @@
 #### Requested by Zeev
 In personal priority order
-1. Terminology change: share/save/save-as -> save/export/export-as
+1. Terminology change: share/save/save-as -> save/export/export-as [(#1232)](https://github.com/IsraelHikingMap/Site/issues/1232)
 1. Ability to add/edit gates/barriers and drinking water from the site and app
 1. Reading and and writing track/route files w/o network connectivity
 1. Creating and editing public POIs w/o network connectivity
