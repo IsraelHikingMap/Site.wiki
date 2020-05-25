@@ -24,3 +24,16 @@ In personal priority order
 1. App: Hide the buttons when not in use ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
 1. Stop supporting some file formats in the app - twl for example - related to offline files usage
 1. Show impact on route while its format dialog is open ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
+
+#### Guy’s topics
+1. Restructure saving logic – partially discussed in terminology change (#1232)
+1. Simplifying the app interface, partially discussed in “Hide the buttons when not in use (#1180)”
+1. Lost route alert in background (#838)
+1. Noisy elevation signal (#1076)
+1. Redesign current location arrowhead (#1093)
+1. Ability to add and display a drinking water POIs (#454)
+1. Minimize the abuse of the add POI feature (#779)
+1. "Route-to" navigation from current position (#1132)
+1.  Add preview of route format (#1157)
+1. Improving "follow route" when a planned route is circular or overlaps itself (#1222)
+1. Ability to add/edit gates/barriers/hazard (#454)
