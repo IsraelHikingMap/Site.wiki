@@ -12,18 +12,16 @@ In personal priority order
 1. (Partial?) automation for updating offline maps and other data
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
-#### Harel's topics
-1. Status of tasks - how to know what is being worked on and what's the current status of that task
-1. How to prioritize Github issues (Offline features is a good example)
-1. What should be in this wiki
-1. When can an issue be closed
-1. How to solve UX discussions
+#### Harel's high priority issues
+1. Offline pois ([#1169](https://github.com/IsraelHikingMap/Site/issues/1169))
+1. Offline open/save to file and public POIs offline edit ([#1135](https://github.com/IsraelHikingMap/Site/issues/1135)), and stop supporting some file formats in the app - twl for example
+1. files usage, also related to terminology changes and iOS files ([#1227](https://github.com/IsraelHikingMap/Site/issues/1227))
+1. Adding "Simple" POIs ([#454](https://github.com/IsraelHikingMap/Site/issues/454))
+1. Redesign main buttons interface only for mobile client ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
+
+Topics to discuss:
 1. Aligned expected time to response on a mail/facebook report, who should own it?
 1. Marketing presence - facebook, blog, tutorials/presentations
-1. files usage, also related to terminology changes and iOS files ([#1227](https://github.com/IsraelHikingMap/Site/issues/1227))
-1. App: Hide the buttons when not in use ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
-1. Stop supporting some file formats in the app - twl for example - related to offline files usage
-1. Show impact on route while its format dialog is open ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
 #### Guy’s topics
 1. Restructure saving logic – partially discussed in terminology change ([#1232](https://github.com/IsraelHikingMap/Site/issues/1232))
@@ -37,3 +35,7 @@ In personal priority order
 1. Add preview of route format  ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Improving "follow route" when a planned route is circular or overlaps itself ([#1222](https://github.com/IsraelHikingMap/Site/issues/1222))
 1. Ability to add/edit gates/barriers/hazard ([#454](https://github.com/IsraelHikingMap/Site/issues/454))
+
+Decisions:
+1. Status update of tasks each phone conversation
+2. Keep here a list of tasks for each one so we can align prioritization
