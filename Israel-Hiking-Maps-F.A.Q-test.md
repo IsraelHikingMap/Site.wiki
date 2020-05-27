@@ -54,8 +54,11 @@
 https://israelhiking.osm.org.il
 ### איפה אפשר להוריד את האפליקציה?
 את האפליקציה לאנדרואיד אפשר למצוא כאן:
+
  https://play.google.com/store/apps/details?id=il.org.osm.israelhiking
+
 ולאייפון בכתובת:
+
 https://apps.apple.com/us/app/israel-hiking-map/id1451300509
 ### אילו מפות קיימות?
 באתר ובאפליקציה מסופקות שתי מפות ווקטוריות מבוססות OpenStreetMap, האחת של סימון שבילים, ואחת עבור אופני הרים. אנחנו תומכים עדיין במפות ראסטר ישנות שניתן להציג באתרים ואפליקציות חיצוניים.
