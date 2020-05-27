@@ -16,7 +16,7 @@ In personal priority order
 1. Offline pois ([#1169](https://github.com/IsraelHikingMap/Site/issues/1169))
 1. Offline open/save to file and public POIs offline edit ([#1135](https://github.com/IsraelHikingMap/Site/issues/1135)), and stop supporting some file formats in the app - twl for example
 1. files usage, also related to terminology changes and iOS files ([#1227](https://github.com/IsraelHikingMap/Site/issues/1227))
-1. Adding "Simple" POIs ([#454](https://github.com/IsraelHikingMap/Site/issues/454))
+1. Adding "Simple" POIs ([#1236](https://github.com/IsraelHikingMap/Site/issues/1236))
 1. Redesign main buttons interface only for mobile client ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
 
 Topics to discuss:
