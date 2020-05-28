@@ -1,3 +1,8 @@
+<head>
+<meta property="og:image" content="https://user-images.githubusercontent.com/689201/83165704-976bd380-a116-11ea-87d4-dc1f2a37ee2d.jpg">
+<link rel="https://user-images.githubusercontent.com/689201/83165704-976bd380-a116-11ea-87d4-dc1f2a37ee2d.jpg">
+</head>
+
 ![image](https://user-images.githubusercontent.com/689201/83165704-976bd380-a116-11ea-87d4-dc1f2a37ee2d.jpg)
 <div dir="rtl">
 
