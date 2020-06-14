@@ -1,7 +1,6 @@
 <div dir="rtl">
 
 ![FAQ](https://user-images.githubusercontent.com/689201/83407993-8a066000-a41a-11ea-9018-1c717a59637c.png)
-
 # השאלות
 
 **[רקע](#רקע)**
@@ -206,10 +205,9 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 ### איך מוסיפים או משנים פרטים לא נכונים במפה?
 נרשמים לאתר OSM ומתחילים לערוך את המפה. הסברים נוספים בסרטונים שהכינו הלל יקיר וגיא שחר: 
 
-1. [כלים בסיסיים](https://www.facebook.com/100004327806438/videos/g.994960670559126/597479600406295/?type=2&theater)
-2. [עריכה מהקלטת GPS](https://www.facebook.com/100004327806438/videos/g.994960670559126/597482377072684/?type=2&theater)
-3. [עריכה בעזרת Strava heatmap](https://www.facebook.com/100004327806438/videos/g.994960670559126/597483540405901/?type=2&theater)
-4. [טיפול ב-relations](https://www.facebook.com/100004327806438/videos/g.994960670559126/597484567072465/?type=2&theater)
+1. [כלים בסיסיים](https://youtu.be/PUMTUC7i1XU)
+2. [עריכה מהקלטת  GPS](https://www.youtube.com/watch?v=S8eh2HTWuTk)
+3. [טיפול ב-relations](https://www.youtube.com/watch?v=HclH_MxXuUY)
 5. [תיוג שבילי אופניים ב-OSM](https://www.facebook.com/guy.shakhar/videos/10156349211909589/)
 ### איך להוסיף באופן פשוט יותר מסלולים מסומנים למפה?
 הדרך הקלה למתחילים לעדכן את המפה היא להקליט בשטח מסלול בפורמט gpx, להעלות אותו דרך אתר המפה ל-OSM ואז לאפשר לאתר לזהות מקטעים חסרים. האתר יאפשר לכם לסמן אם הם שבילים רגליים, מתאימים לרכב או לאופניים ולציין מהו סימון השבילים שלהם. 
