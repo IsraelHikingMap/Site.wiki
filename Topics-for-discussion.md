@@ -21,9 +21,9 @@ In personal priority order
 1. Offline open/save to file ([#1135](https://github.com/IsraelHikingMap/Site/issues/1135)), and stop supporting some file formats in the app - twl for example
 
 Topics to discuss:
+1. Marketing presence/support - Facebook replies and surveys, blog, video tutorials, zoom presentations, store replies, store images, bike routes moderation solution, mail replies.
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
 1. Aligned expected time to response on a mail/facebook report, who should own it?
-1. Marketing presence - Facebook, blog, tutorials/presentations
 1. Expired subscription handling
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
