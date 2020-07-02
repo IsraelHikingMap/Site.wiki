@@ -25,6 +25,7 @@ Topics to discuss:
 1. Aligned expected time to response on a mail/facebook report, who should own it?
 1. Marketing presence - Facebook, blog, tutorials/presentations
 1. Expired subscription handling
+1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
 #### Guy’s topics
 1. Restructure saving logic – partially discussed in terminology change ([#1232](https://github.com/IsraelHikingMap/Site/issues/1232))
