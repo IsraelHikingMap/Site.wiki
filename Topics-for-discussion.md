@@ -27,6 +27,10 @@ Topics to discuss:
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
 #### Guy’s topics
+1. Optimizing google search - in particular "Israel hiking download"
+1. Free presence in various sites
+1. Analyzing the survey
+1. Priority functions questionnaire in Facebook
 1. Restructure saving logic – partially discussed in terminology change ([#1232](https://github.com/IsraelHikingMap/Site/issues/1232))
 1. Simplifying the app interface, partially discussed in “Hide the buttons when not in use ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
 1. Lost route alert in background ([#838](https://github.com/IsraelHikingMap/Site/issues/838))
@@ -37,7 +41,6 @@ Topics to discuss:
 1. "Route-to" navigation from current position  ([#1132](https://github.com/IsraelHikingMap/Site/issues/1132))
 1. Add preview of route format  ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Improving "follow route" when a planned route is circular or overlaps itself ([#1222](https://github.com/IsraelHikingMap/Site/issues/1222))
-1. Ability to add/edit gates/barriers/hazard ([#454](https://github.com/IsraelHikingMap/Site/issues/454))
 
 Decisions:
 1. Status update of tasks each phone conversation
