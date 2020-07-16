@@ -7,6 +7,7 @@
  * `sudo npm install -g ios-sim`
  * `sudo npm install -g ios-deploy --unsafe-perm=true`
  * `git clone ...` to the desired location.
+ * How to manage user secrets can be read [here](https://www.karltarvas.com/2019/10/28/visual-studio-mac-manage-user-secrets.html#:~:text=Somewhat%20surprisingly%20and%20inconveniently%2C%20Visual,menu%2C%20it's%20simply%20not%20there.&text=The%20secrets%20are%20stored%20in,usersecrets%20under%20the%20appropriate%20hash.)
 
 ## Using a Windows machine 
 (I haven't found a way to connect a iOS device to the virtual machine though...):
