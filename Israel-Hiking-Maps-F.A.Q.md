@@ -239,7 +239,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 
 
 ### איך אפשר לתייג את השמות, הכיוונים ודרגות הקושי של הסינגלים במפת האופניים?
-ראו בסרטון הזה.
+ראו בסרטון [הזה](https://www.facebook.com/guy.shakhar/videos/10156349211909589/).
 
 ### האם אפשר לערוך את המפות על סמך מפת החום של סטראבה?
 זה חוקי ומומלץ. הלינק [הזה](https://www.openstreetmap.org/edit?editor=id#background=custom:https%3A%2F%2Fanygis.ru%2Fapi%2Fv1%2FTracks_Strava_Ride%2F%7Bx%7D%2F%7By%7D%2F%7Bz%7D&map=9.211365976710145/31.878625466191878/34.14826952512976)
