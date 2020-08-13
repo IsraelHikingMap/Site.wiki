@@ -229,7 +229,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 קיימים אתרים ותוכנות שלא תומכים בגרסאות חדשות יותר של פורמט המסלולים (GPX). במקרה כזה שמרו את המסלול בפורמט Single track GPX תחת ”שמירה בשם...“.
 
 </details>
-<details><summary><b>האם אפשר לקבל את נתוני הגובה (DEM) שבהם אתם משתמשים?</b></summary><br/>
+### <details><summary><b>האם אפשר לקבל את נתוני הגובה (DEM) שבהם אתם משתמשים?</b></summary><br/>
 
 נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל על ידי [4cast LTD](https://4cast-solutions.com/). קבצים בפורמט hgt זמינים ב[גיטהב של המפה](/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER).
 </details>
