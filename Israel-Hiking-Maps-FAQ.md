@@ -31,7 +31,6 @@ https://israelhiking.osm.org.il
 </details>
 
 ## המפות
-</details>
 <details><summary><b>אילו מפות קיימות?</b></summary><br/>
 
 באתר ובאפליקציה מסופקות שתי מפות ווקטוריות מבוססות OpenStreetMap, האחת עם סימון שבילים, ואחת עבור אופני הרים. 
@@ -80,7 +79,6 @@ https://israelhiking.osm.org.il
 </details>
 
 ## תכנון מסלול
-</details>
 <details><summary><b>איך מתכננים מסלול?</b></summary><br/>
 
 ראו הסבר [בסרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155138991564589/?type=2&theater) 
@@ -131,7 +129,6 @@ https://israelhiking.osm.org.il
 </details>
 
 ## השימוש באפליקציה
-</details>
 <details><summary><b>איך רוכשים מנוי ומתקינים את המפות לשימוש אוף-ליין?</b></summary><br/>
 
 ניגשים לכפתור ”מפות ושכבות“ באפליקציה מצד שמאל. בתחתית העמוד יש כפתור ירוק להורדת המפות בתשלום. משקל הקובץ הראשוני הוא כ-500 MB, על כן עדיף להוריד כשיש קליטת wi-fi.  עדכונים שוטפים שוקלים פחות מ-100 MB כי אין צורך לעדכן את הטופוגרפיה. 
@@ -174,7 +171,6 @@ https://israelhiking.osm.org.il
 </details>
 
 ## שימוש במשאבי הפרוייקט באתרים ואפליקציות חיצוניים
-</details>
 <details><summary><b>האם זה בחינם?</b></summary><br/>
 
 כל היכולות של האתר והאפליקציה, כולל מפות מקוונות, זמינים בחינם למשתמשים פרטיים.  
@@ -216,12 +212,13 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 
 קוד האתר, האפליקציה והמפות עצמן משוחררים תחת רשיון CC BY-NC-SA 3.0. לשימוש מסחרי יש לפנות למחברים. אנחנו משתמשים במידע מ OpenStreetMap כפוף לרשיון ODbL. 
 ניתן להציג את המפה בתוך אתרים אחרים, בתאום עם המחברים, ע“י יצירת שיתוף וההכנסתו לקוד הבא: 
-<div dir="ltr">
-<iframe src='https://israelhiking.osm.org.il/#!/?baselayer=Israel_MTB_Map&url=YOUR LINk GOES HERE' width='800' height='500' frameborder='5' scrolling='no'></iframe>
-<div dir="rtl">
+
+<pre dir="ltr"><code>&lt;iframe src='https://israelhiking.osm.org.il/#!/?baselayer=Israel_MTB_Map&amp;url=YOUR LINK GOES HERE'
+        width='800' height='500' frameborder='5' scrolling='no'&gt;
+&lt;/iframe&gt;
+</code></pre>
 
 ניתן לשלוט בגודל חלון התצוגה ומאפייניו בעזרת הקוד.
-
 
 </details>
 <details><summary><b>למה אני לא רואה באתר או תוכנה חיצוניים כלשהם את המסלול שתכננתי אצלכם?</b></summary><br/>
@@ -235,7 +232,6 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 </details>
 
 ## עריכת המפה
-</details>
 <details><summary><b>איך מוסיפים או משנים פרטים לא נכונים במפה?</b></summary><br/>
 
 נרשמים לאתר OSM ומתחילים לערוך את המפה. הסברים נוספים בסרטונים שהכינו הלל יקיר וגיא שחר: 
@@ -274,7 +270,6 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 </details>
 
 ## תמיכה נוספת
-</details>
 <details><summary><b>מהי כתובת קבוצת הפייסבוק של הפרוייקט?</b></summary><br/>
 
 [https://www.facebook.com/groups/israelhikingmap](https://www.facebook.com/groups/israelhikingmap)
