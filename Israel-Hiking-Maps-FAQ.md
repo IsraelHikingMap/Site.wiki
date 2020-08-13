@@ -302,3 +302,10 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 "localhost"
 </details>
 
+## סרטוני הדרכה
+
+- [איך מוסיפים מפה בהתאמה אישית?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
+- [איך מתכננים מסלול?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155138991564589/?type=2&theater) 
+- [איך שומרים לקובץ מסלול שקיים במפה?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10154694281899589/?type=2&theater)
+- [איך מפצלים ומאחדים מסלולים שונים?](https://www.facebook.com/guy.shakhar/videos/10155695168604589)
+- [איך אפשר לתייג את השמות, הכיוונים ודרגות הקושי של הסינגלים במפת האופניים?](https://www.facebook.com/guy.shakhar/videos/10156349211909589)
