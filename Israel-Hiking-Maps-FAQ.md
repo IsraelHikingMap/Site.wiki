@@ -2,6 +2,7 @@
 
 ![FAQ](https://user-images.githubusercontent.com/689201/83407993-8a066000-a41a-11ea-9018-1c717a59637c.png)
 # השאלות הנפוצות
+לחצו על השאלה ותגלו את התשובה
 ## רקע
 <details><summary><b>מהן מטרות הפרוייקט?</b></summary><br/>
 
