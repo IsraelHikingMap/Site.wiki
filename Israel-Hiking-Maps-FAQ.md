@@ -231,8 +231,9 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-כדי למצוא נ"צ בעל קואורדינות מסוימות, פשוט מקלידים אותן בחיפוש. כדי לזהות קואורדינטות של נקודה במפה, נוקטים בצעדים הבאים:
-![image](https://user-images.githubusercontent.com/689201/85993524-26faef80-b9ff-11ea-91dc-4cabbaa1d4f8.png)
+- כדי למצוא נ"צ בעל קואורדינות מסוימות, פשוט מקלידים אותן בחיפוש. 
+- כדי לזהות קואורדינטות של נקודה במפה, נוקטים בצעדים הבאים:   
+  <img width="25%" src="https://user-images.githubusercontent.com/689201/85993524-26faef80-b9ff-11ea-91dc-4cabbaa1d4f8.png"/>
 </details>
 
 <a id="איך-משנים-את-נקודת-ההתחלה-של-מסלול-מעגלי-מפצלים-ומחברים-מסלולים"/>
