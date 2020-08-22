@@ -12,7 +12,7 @@ The main flow can be found in the following class `AddibleGpxLinesFinderService`
 ![image](https://user-images.githubusercontent.com/3269297/34457508-102bd930-edbb-11e7-8ce4-9ad98fa5ee40.png)
 
 3. Split self loops and remove duplication - this step travel across the unmapped lines and split the lines when it finds a line that creates a self loop - this is done by going over every point from end to start going away from close proximity points and see if there are other points along the line that returns to the proximity of the first node.
-In the following image the red dot is the self closing point which will cause a split to the line the read circle area is the proximity area - we use 30 meters.
+In the following image the red dot is the self closing point which will cause a split to the line. The red circle area is the proximity area - we use 30 meters.
 ![image](https://user-images.githubusercontent.com/3269297/34457473-e5157f5e-edb9-11e7-9e92-bf390a17d335.png)
 
 step 2 will be performed now on new lines to remove duplication.
