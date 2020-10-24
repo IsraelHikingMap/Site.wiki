@@ -13,7 +13,7 @@ In personal priority order
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
 #### Harel's high priority issues
-1. Offline open/save to file ([#1135](https://github.com/IsraelHikingMap/Site/issues/1135)), and stop supporting some file formats in the app - twl for example
+1. Offline open/save to file ([#1340](https://github.com/IsraelHikingMap/Site/issues/1340))
 1. Offline POIs add and update.
 
 Topics to discuss:
