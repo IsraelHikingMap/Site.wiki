@@ -13,16 +13,12 @@ In personal priority order
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
 #### Harel's high priority issues
-1. Redesign main buttons interface only for mobile client ([#1180](https://github.com/IsraelHikingMap/Site/issues/1180))
-1. Offline POIs add and update.
-1. Avoid some of the import scenarios ([#1143](https://github.com/IsraelHikingMap/Site/issues/1143))
-1. Files usage, also related to terminology changes, might be redundant after the above redesign
 1. Offline open/save to file ([#1135](https://github.com/IsraelHikingMap/Site/issues/1135)), and stop supporting some file formats in the app - twl for example
+1. Offline POIs add and update.
 
 Topics to discuss:
 1. Marketing presence/support - Facebook replies and surveys, blog, video tutorials, zoom presentations, store replies, store images, bike routes moderation solution, mail replies.
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
-1. Aligned expected time to response on a mail/facebook report, who should own it?
 1. Expired subscription handling
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
