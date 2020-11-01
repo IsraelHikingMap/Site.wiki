@@ -8,6 +8,10 @@ In personal priority order
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
+Topics to discuss:
+1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
+1. Advanced settings is inaccessible w/o network connectivity
+
 #### Harel's high priority issues
 1. Offline open/save to file ([#1340](https://github.com/IsraelHikingMap/Site/issues/1340))
 1. Offline POIs add and update.
