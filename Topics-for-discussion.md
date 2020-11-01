@@ -18,6 +18,7 @@ Topics to discuss:
 
 Topics to discuss:
 1. Marketing presence/support - Facebook replies and surveys, blog, video tutorials, zoom presentations, store replies, store images, bike routes moderation solution, mail replies.
+1. Desktop experience - change or keep?
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
 1. Expired subscription handling
 1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
