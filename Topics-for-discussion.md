@@ -1,6 +1,5 @@
 #### Requested by Zeev
 In personal priority order
-1. Terminology change: share/save -> save/export ([#1232](https://github.com/IsraelHikingMap/Site/issues/1352))
 1. Reading and and writing track/route files w/o network connectivity
 1. Creating and editing public POIs w/o network connectivity
 1. Saving and restoring "shares" w/o network connectivity
