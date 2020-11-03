@@ -11,7 +11,7 @@
 
 ###  מפות היסטוריות 
 
-* [מפת ז'קוטן הצרפתית משנת 1818 (התאמה חלקית) - 1:100,000](https://israelhiking.osm.org.il/share/J4g8QljxuO)
+* [מפת ז'קוטן הצרפתית משנת 1818 - 1:100,000, התאמה חלקית](https://israelhiking.osm.org.il/share/J4g8QljxuO)
 * [מפת PEF הבריטית משנות ה-70 של המאה ה-19 - 1:63,360](https://israelhiking.osm.org.il/share/7wQeemjl0i)
 * [מפת הנגב של ניוקומב משנת 1914 - 1:125,000](https://israelhiking.osm.org.il/share/LUYuafLDEv)
 * [מפה מנדטורית משנות ה־40 - 1:20,000, ללא הנגב](https://israelhiking.osm.org.il/share/ENuFbTmOII)
