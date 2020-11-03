@@ -11,11 +11,11 @@
 
 ###  מפות היסטוריות 
 
-* [מפת ז'קוטן הצרפתית משנת 1818 - 1:100,000, התאמה חלקית](https://israelhiking.osm.org.il/share/J4g8QljxuO)
-* [מפת PEF הבריטית משנות ה-70 של המאה ה-19 - 1:63,360](https://israelhiking.osm.org.il/share/7wQeemjl0i)
-* [מפת הנגב של ניוקומב משנת 1914 - 1:125,000](https://israelhiking.osm.org.il/share/LUYuafLDEv)
-* [מפה מנדטורית משנות ה־40 - 1:20,000, ללא הנגב](https://israelhiking.osm.org.il/share/ENuFbTmOII)
-* [מפה משנות ה-50 - 1:100,000, מנדטורית עם תיקונים של מחלקת המדידות](https://israelhiking.osm.org.il/share/JfYa62FwbI)
+* [מפת ז'קוטן הצרפתית משנת 1818](https://israelhiking.osm.org.il/share/J4g8QljxuO) - 1:100,000, התאמה חלקית
+* [מפת PEF הבריטית משנות ה-70 של המאה ה-19](https://israelhiking.osm.org.il/share/7wQeemjl0i) - 1:63,360
+* [מפת הנגב של ניוקומב משנת 1914](https://israelhiking.osm.org.il/share/LUYuafLDEv) - 1:125,000
+* [מפה מנדטורית משנות ה־40](https://israelhiking.osm.org.il/share/ENuFbTmOII) - 1:20,000, ללא הנגב
+* [מפה משנות ה-50](https://israelhiking.osm.org.il/share/JfYa62FwbI) - 1:100,000, מנדטורית עם תיקונים של מחלקת המדידות
 
 ###  מפות תעופה - באדיבות אתר [flight-maps](https://flight-maps.com/)
 * [מפת גובה נמוך לתעופה הספורטיבית](https://israelhiking.osm.org.il/share/mbJNjivOCH)
@@ -28,6 +28,6 @@
 
 * [מפה גיאולוגית מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/rryPoWQwE2)
 * [סקר קרקע מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/VZMYN6SBUr)
-* [זיהום אור NASA light polution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
-* [מפת קוד בט"ש "סיריוס" - גזרת התעלה במלחמת יום הכיפורים](https://israelhiking.osm.org.il/share/r3WiumHmyv)
+* [זיהום אור NASA light pollution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
+* [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/r3WiumHmyv) - גזרת התעלה במלחמת יום הכיפורים
 </div>
