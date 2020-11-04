@@ -63,8 +63,9 @@ https://israelhiking.osm.org.il
 
 בגרסה ששוחחרה באוקטובר 2020 נעשה שינוי בממשק על מנת להגדיל את שטח המסך המוקדש למפה ולהתאים את הממשק לשימושים הנפוצים:
 
-- רוב הכפתורים הוחלפו בתפריט שנפתח על ידי הכפתור ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/gh-pages/png/16/bars.png)
-- שלושת השימושים הנפוצים ביותר - החיפוש, העריכה והסטטיסטיקה - הפכו לפקדים שאותם ניתן להציג באופן קבוע על המסך, או להוריד לפי הצורך
+- רוב הכפתורים הוחלפו בתפריט שנפתח על ידי הכפתור
+  <img height="16" width="16" align="bottom" src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/gh-pages/svg/bars.svg" />
+- שלושת השימושים הנפוצים ביותר - החיפוש, העריכה והסטטיסטיקה - הפכו לפקדים שאותם ניתן להציג באופן קבוע על המסך, או להוריד, לפי הצורך
 - לצד הכפתורים שבתפריט נוסף מלל שמתאר אותם
 - מגוון האפשרויות לשמירה, שיתוף וגישה לקבצים יופיעו עם לחיצה על כפתור הקבוצה שלהם
 - ניתן להציג בתפריט פעולות נפוצות פחות על ידי לחיצה על "עוד..." ולחזור לתפריט מקוצר על ידי לחיצה על "פחות..."
@@ -87,11 +88,20 @@ https://israelhiking.osm.org.il
 
 באתר ובאפליקציה מסופקות שתי מפות ווקטוריות מבוססות OpenStreetMap, האחת עם סימון שבילים, ואחת עבור אופני הרים. 
 לכל אחת מן המפות יש גרסה אנגלית וגרסה עברית שניתן לעבור ביניהן בעזרת כפתור השפה. כמו כן אנחנו מראים אורתופוטו ארצי ברזולוציה 2 מטר המבוסס על נתונים מתוך אתר [data.gov.il](https://data.gov.il) ומספקים שכבהת שקופות של שבילים מסומנים ושבילי אופניים אותן אפשר להעלות על גביו.
-
-אפשר גם להוסיף מפות [מרשימת המקורות החיצוניים](https://github.com/IsraelHikingMap/Site/wiki/Custom-maps)
-
-משתמשים מתקדמים יכולים להוסיף מפות נוספות בהתאמה אישית (ראו [למטה](#איך-אפשר-להוסיף-את-המפות-הישנות-לישומים-עם-הגדרת-מפות-אישית)).
 </details>
+
+<a id="איך-מוסיפים-מפה-בהתאמה-אישית"/> <!--- Please keep for backward compatibility -->
+<a id="איך-מוסיפים-מפות"/>
+<details><summary><b>איך מוסיפים מפות?&emsp;
+<a href="#איך-מוסיפים-מפות">
+  <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
+</a></b></summary><br/>
+
+[כאן](https://github.com/IsraelHikingMap/Site/wiki/Custom-maps) יש רשימת מפות נוספות לשימוש אישי.
+
+על הוספת מפות משלכם יש הסבר ב[סרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
+</details>
+
 <a id="אילו-יתרונות-יש-למפות-ווקטוריות"/>
 <details><summary><b>אילו יתרונות יש למפות ווקטוריות?&emsp;
 <a href="#אילו-יתרונות-יש-למפות-ווקטוריות">
@@ -126,7 +136,9 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-לוחצים על כפתור המידע “i" ואז על לשונית ה“מקרא“.
+לוחצים על כפתור המידע 
+<img height="16" width="16" src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/gh-pages/svg/info.svg" />
+ואז על לשונית ה“מקרא“.
 
 <img width="20%" src="https://user-images.githubusercontent.com/1304610/84197441-9a69ab00-aaaa-11ea-9e82-e84b805ce9ce.png"/>
 
@@ -138,7 +150,7 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-במפת הטיולים מוצגים שבילים מסומנים של גופים רבים. בינהם: הועדה לשבילי ישראל, הקרן הקיימת לישראל, רשות הטבע והגנים, ערים, מועצות מקומיות ועוד. 
+**במפת הטיולים** מוצגים שבילים מסומנים של גופים רבים. בינהם: הועדה לשבילי ישראל, הקרן הקיימת לישראל, רשות הטבע והגנים, ערים, מועצות מקומיות ועוד. 
 צבע השביל במפת הטיולים הוא צבע סימון השביל בשטח. לצבע אין משמעות של קושי או חשיבות. 
 אגב, במקרים של חפיפה בין שבילים מסומנים של גופים שונים אנחנו נוהגים לתת עדיפות לצבע השביל של הוועדה לשבילי ישראל.
 </details>
@@ -149,7 +161,7 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-צבע השביל מייצג את רמת הקושי הטכני שלו. ירוק-קל, כחול-בינוי, אדום-קשה, שחור-אתגרי. סגול-לא ידוע. ההילה מייצגת את צבע סימון השביל. שביל רציף הוא ייעודי לאופניים, מקווקוו - שביל לשימוש כללי.  
+**במפת האופניים** צבע השביל מייצג את רמת הקושי הטכני שלו. ירוק-קל, כחול-בינוי, אדום-קשה, שחור-אתגרי. סגול-לא ידוע. ההילה מייצגת את צבע סימון השביל. שביל רציף הוא ייעודי לאופניים, מקווקוו - שביל לשימוש כללי.  
 </details>
 
 <a id="מה-ההבדל-בין-מפת-הטיולים-למפת-סימון-שבילים-של-החברה-להגנת-הטבע"/>
@@ -160,16 +172,6 @@ https://israelhiking.osm.org.il
 
 מפת הטיולים שואפת להיות הגרסה הדיגיטלית של מפת סימון השבילים. בגלל שמדינת ישראל לא משחררת באופן חופשי את מסלולי הסמ"ש, המפה מתבססת על מיפוי GPS של משתמשים מהשטח.
 יוצא מזה שהמיפוי מעודכן יותר ומדוייק יותר ממפות סמ"ש, אבל גם שהמיפוי מלא רק באזורים מטויילים כמו הרי ירושלים, וחלקי באזורים לא מטויילים כמו שטחי A ברש"פ. 
-</details>
-
-<a id="איך-מוסיפים-מפה-בהתאמה-אישית"/>
-<details><summary><b>איך מוסיפים מפה בהתאמה אישית?&emsp;
-<a href="#איך-מוסיפים-מפה-בהתאמה-אישית">
-  <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
-</a></b></summary><br/>
-
-[כאן](https://github.com/IsraelHikingMap/Site/wiki/Custom-maps) יש רשימת מפות נוספות לשימוש אישי.
-על הוספת מפות משלכם יש הסבר ב[סרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 </details>
 
 ## תכנון מסלול
@@ -189,7 +191,8 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-לוחצים לחיצה על נקודת ההתחלה או הסיום של המסלול ואז על כפתור החץ הדו כיווני.
+לוחצים לחיצה על נקודת ההתחלה או הסיום של המסלול ואז על כפתור החיצים
+<img height="16" width="16" src="https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/gh-pages/svg/arrows-h.svg" />.
 
 <img width="20%" src="https://user-images.githubusercontent.com/1304610/84198294-ff71d080-aaab-11ea-85d0-68ddebdf3d10.png"/>
 
