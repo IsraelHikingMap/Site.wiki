@@ -16,6 +16,7 @@ Topics to discuss:
 
 Topics to discuss:
 1. E-Mail replies turns?
+1. Translation of site and maps to other languages
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
 1. Expired subscription handling
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
