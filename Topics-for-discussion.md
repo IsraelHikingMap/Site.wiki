@@ -12,15 +12,12 @@ Topics to discuss:
 1. Advanced settings is inaccessible w/o network connectivity
 
 #### Harel's high priority issues
-1. Offline open/save to file ([#1340](https://github.com/IsraelHikingMap/Site/issues/1340))
 1. Offline POIs add and update.
 
 Topics to discuss:
-1. Marketing presence/support - Facebook replies and surveys, blog, video tutorials, zoom presentations, store replies, store images, bike routes moderation solution, mail replies.
-1. Desktop experience - change or keep?
+1. E-Mail replies turns?
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
 1. Expired subscription handling
-1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
 #### Guy’s topics
@@ -41,6 +38,12 @@ Topics to discuss:
 1. Add preview of route format  ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Improving "follow route" when a planned route is circular or overlaps itself ([#1222](https://github.com/IsraelHikingMap/Site/issues/1222))
 
-Decisions:
-1. Status update of tasks each phone conversation
-2. Keep here a list of tasks for each one so we can align prioritization
+Reminder for things that can be done to improve presence:
+* Facebook surveys and posts
+* Blog 
+* Video tutorials
+* Zoom presentations
+* Store replies
+* Store images 
+* Bike routes moderation solution (External source?)
+* Site and app translation for Arabic and Russian
