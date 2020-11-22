@@ -19,6 +19,7 @@ Topics to discuss:
 Topics to discuss:
 1. Digital marketing resources allocation?
 1. Expired subscription handling
+1. Google play users feedback responses
 1. POIs on the map and POI layer collision ([#1261](https://github.com/IsraelHikingMap/Site/issues/1261))
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 
