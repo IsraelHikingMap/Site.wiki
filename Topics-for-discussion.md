@@ -1,9 +1,5 @@
 #### Requested by Zeev
 In personal priority order
-1. Reading and and writing track/route files w/o network connectivity
-1. Creating and editing public POIs w/o network connectivity
-1. Saving and restoring "shares" w/o network connectivity
-1. Creating and editing private routes and private POIs w/o network connectivity
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
@@ -12,9 +8,10 @@ Topics to discuss:
 1. Advanced settings is inaccessible w/o network connectivity
 
 #### Harel's high priority issues
-1. Offline POIs create and update.
-1. Offline shares view and sync.
-1. Offline share create and update.
+1. Offline public POIs create and update
+1. Offline shares view and sync
+1. Offline route planning
+1. Offline share create and update
 
 Topics to discuss:
 1. Digital marketing resources allocation - study the possibilities
