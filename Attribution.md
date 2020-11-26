@@ -9,7 +9,7 @@ This page is here in order to list the attribution related to the site, map, til
  * Vector tile schema © Zeev Stadler
  * Hiking map style © Zeev Stadler
  * Biking map style © Guy Shakhar
- * Public points and routes data from [iNature](https://inature.info/), [Nakeb](https://www.nakeb.co.il/), [Jeepolog](http://www.jeepolog.com/) and [Wikipedia](https://www.wikipedia.org/)
+ * Public points and routes data from [iNature](https://inature.info/), [Nakeb](https://www.nakeb.co.il/), [Jeepolog](http://www.jeepolog.com/), [IBT](https://ibt.org.il/), [KKL](https://www.eyarok.org.il/bike/) and [Wikipedia](https://www.wikipedia.org/)
  * Other related software can be found [here](https://github.com/IsraelHikingMap/Site/blob/master/README.md)
 
  
