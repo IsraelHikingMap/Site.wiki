@@ -14,6 +14,7 @@ Topics to discuss:
 1. Offline share create and update
 
 Topics to discuss:
+1. Offline sync for Oruxmaps, storage requirements and future support
 1. Update of merged OSM entities - brainstorm the solution
 1. Google play users feedback responses - notification was updates, need to answer exiting ones.
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
