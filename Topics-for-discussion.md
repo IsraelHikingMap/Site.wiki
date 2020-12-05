@@ -4,6 +4,7 @@ In personal priority order
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
 Topics to discuss:
+1. Layers button
 1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
 1. Advanced settings is inaccessible w/o network connectivity
 
