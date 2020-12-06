@@ -5,7 +5,6 @@
 
 ### מפות עדכניות
 * [מפת OSM סטנדרטית](https://israelhiking.osm.org.il/share/nB1WXlmn19)
-* [מפת וויקימדיה](https://israelhiking.osm.org.il/share/RtZcak2WfX)
 * [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/cSGUk0lVUJ)
 * [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
 
