@@ -15,7 +15,6 @@ Topics to discuss:
 1. Offline share create and update
 
 Topics to discuss:
-1. Picnic areas without image, title and description - simple POI ([#1382](https://github.com/IsraelHikingMap/Site/issues/1382))
 1. Update of merged OSM entities - brainstorm the solution
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 1. Digital marketing resources allocation - need a landing page and ppc out sourcing - checking prices...
