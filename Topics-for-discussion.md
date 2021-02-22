@@ -10,12 +10,12 @@ Topics to discuss:
 
 #### Harel's high priority issues
 1. Offline public POIs create and update
-1. Offline shares view and sync
 1. Offline route planning
 1. Offline share create and update
 
 Topics to discuss:
 1. Update of merged OSM entities - brainstorm the solution
+1. Show and clear selected share ([#1429](https://github.com/IsraelHikingMap/Site/issues/1429))
 1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157))
 1. Digital marketing resources allocation - need a landing page and ppc out sourcing - checking prices...
 
