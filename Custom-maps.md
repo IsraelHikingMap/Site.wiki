@@ -26,7 +26,7 @@
 ### שכבות שקופות
 
 * [מצב הגבים](https://israelhiking.osm.org.il/share/6HKO7DYQkW) על פי [עדכוני הקהילה](https://docs.google.com/spreadsheets/d/1BbT762qaYilLnwGD7sJDo8sfs_Y5ExjvixS_Tl3rSas/edit#gid=0) 
-* [מפה גיאולוגית מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/rryPoWQwE2)
+* [מפה גיאולוגית מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/RkaIO3054Z)
 * [סקר קרקע מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/VZMYN6SBUr)
 * [זיהום אור NASA light pollution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
 * [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/r3WiumHmyv) - גזרת התעלה במלחמת יום הכיפורים
