@@ -1,12 +1,11 @@
 #### Requested by Zeev
 In personal priority order
-1. Add preview of route format ([#1157](https://github.com/IsraelHikingMap/Site/issues/1157#issuecomment-589652518))
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
 Topics to discuss:
 1. Layers button
 1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
-1. Advanced settings is inaccessible w/o network connectivity
+1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460))
 
 #### Harel's high priority issues
 1. Offline share create and update (requires offline routing probably)
