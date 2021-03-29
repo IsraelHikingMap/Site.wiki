@@ -4,7 +4,6 @@ In personal priority order
 
 Topics to discuss:
 1. Layers button
-1. Opening a share while recording ([#1347](https://github.com/IsraelHikingMap/Site/issues/1347))
 1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460))
 
 #### Harel's high priority issues
