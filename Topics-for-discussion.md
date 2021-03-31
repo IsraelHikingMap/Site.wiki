@@ -5,6 +5,7 @@ In personal priority order
 Topics to discuss:
 1. Layers button
 1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460))
+1. Remove POI download dialog  ([#1464](https://github.com/IsraelHikingMap/Site/issues/1464))
 
 #### Harel's high priority issues
 1. Offline share create and update (requires offline routing probably)
