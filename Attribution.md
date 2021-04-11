@@ -1,7 +1,7 @@
 This page is here in order to list the attribution related to the site, map, tiles, etc. to reduce attribution real-estate in mobile devices:
 
  * Tiles © [Israel Hiking](https://IsraelHiking.osm.org.il) under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
- * Map data by [OpenStreetMap](https://openstreetmap.org) under [ODbL](https://opendatacommons.org/licenses/odbl/summary/)
+ * Map data © [OpenStreetMap](https://openstreetmap.org) contributors under [ODbL](https://opendatacommons.org/licenses/odbl/summary/)
  * Contour lines courtesy of [4cast LTD](https://4cast-solutions.com/)
  * Public-domain [DEM data](https://github.com/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER) courtesy of [4cast LTD](https://4cast-solutions.com/) 
  * [Imagery](https://data.gov.il/dataset?q=%D7%AA%D7%A6%D7%9C%D7%95%D7%9D+%D7%90%D7%95%D7%99%D7%A8+2015+2+%D7%9E%D7%98%D7%A8&organization=israel_mapping_center) courtesy of [https://data.gov.il/](https://data.gov.il/) and prepared by [Systematics](https://www.systematics.co.il/)
