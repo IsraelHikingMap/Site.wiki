@@ -4,14 +4,21 @@ In personal priority order
 
 Topics to discuss:
 1. Layers button
-1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460))
-1. Remove POI download dialog  ([#1464](https://github.com/IsraelHikingMap/Site/issues/1464))
+1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460)) - Normal
+1. Timeout when opening a POI for update
+1. Transaction-based access to the GPS positions buffer ([#1427](https://github.com/IsraelHikingMap/Site/issues/1427))
 
 #### Harel's high priority issues
+1. Migrate to linux server
+1. Initial tutorial for new users
+1. Images for app store
 1. Offline share create and update (requires offline routing probably)
 
 Topics to discuss:
+1. Store images
+1. Videos
 1. Digital marketing resources allocation - need a landing page and ppc out sourcing - checking prices...
+
 
 #### Guy’s topics
 1. Optimizing google search - in particular "Israel hiking download"
