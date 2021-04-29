@@ -3,9 +3,8 @@ In personal priority order
 1. Keeping visibility of POI and and trail layers as part of a share ([#967](https://github.com/IsraelHikingMap/Site/issues/967#issuecomment-462145940))
 
 Topics to discuss:
-1. Layers button
-1. Barrier POI mapping doesn't comply with OSM guidelines ([#1460](https://github.com/IsraelHikingMap/Site/issues/1460)) - Normal
-1. Timeout when opening a POI for update
+1. Barrier error message ([#1478](https://github.com/IsraelHikingMap/Site/issues/1478))
+1. Layers button ([#1358](https://github.com/IsraelHikingMap/Site/issues/1358))
 1. Transaction-based access to the GPS positions buffer ([#1427](https://github.com/IsraelHikingMap/Site/issues/1427))
 
 #### Harel's high priority issues
