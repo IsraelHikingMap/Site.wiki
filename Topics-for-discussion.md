@@ -10,15 +10,14 @@ Topics to discuss:
 #### Harel's high priority issues
 1. Migrate to linux server
 1. Initial tutorial for new users
-1. Images for app store
-1. Offline share create and update (requires offline routing probably)
+1. Offline share create and update (requires offline routing)
 
 Topics to discuss:
-1. Store images
+1. Barrier error message ([#1478](https://github.com/IsraelHikingMap/Site/issues/1478))
 1. Videos
-1. Digital marketing resources allocation - need a landing page and ppc out sourcing - checking prices...
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
-
+1. Slope algorithm: ([#1413](https://github.com/IsraelHikingMap/Site/issues/1413)), ([#948](https://github.com/IsraelHikingMap/Site/issues/948)), ([#1463](https://github.com/IsraelHikingMap/Site/issues/1463
+))
 
 #### Guy’s topics
 1. Optimizing google search - in particular "Israel hiking download"
