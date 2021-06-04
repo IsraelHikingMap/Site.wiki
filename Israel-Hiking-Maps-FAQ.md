@@ -553,8 +553,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-![image](https://user-images.githubusercontent.com/689201/84593985-fb510480-ae57-11ea-8612-16a13d799592.png)
-
+[ניתן לראות [בסרטון הזה(https://youtu.be/EZ9jqQgpAXY)
 
 </details>
 
