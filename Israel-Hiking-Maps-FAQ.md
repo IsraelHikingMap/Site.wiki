@@ -5,6 +5,7 @@
 לחצו על השאלה ותגלו את התשובה
 
 ## סרטוני הדרכה
+סה״כ זמן הסרטונים הוא פחות משעה, צפייה בהם תוכל לענות על רוב השאלות הנפוצות ולכן הצפייה ממולצת.
 
 - [שימוש בסיסי ביותר במפה](https://youtu.be/KsYngGEPqRU)
 - [עקיבה, הקלטה וסטטיסטיקות נוספות](https://youtu.be/BtdPshrhwl8)
@@ -16,6 +17,8 @@
 - [נושאים אחרים בתפריט הראשי: אודות - מקרא, דיווח על בעיה, שפה](https://youtu.be/Oofd37y-Djg)
 - [נק׳ עניין ציבוריות - עריכה והוספה](https://youtu.be/EZ9jqQgpAXY)
 - [עריכת מסלול מתקדמת](https://youtu.be/yNDVfUA8y3o)
+
+ישנם סרטונים נוספים בסוף המסמך על נושאים מתקדמים של עריכת המפה.
 
 ## רקע
 
@@ -193,7 +196,8 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-ראו הסבר [בסרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155138991564589/?type=2&theater) 
+ישנם שני סרטונים בתחילת המסמך על עריכה ועריכה מתקדמת.
+
 </details>
 
 <a id="איך-הופכים-כיוון-של-מסלול"/>
@@ -215,7 +219,8 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-הסבר ב[סרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10154694281899589/?type=2&theater)
+תפריט -- שמירה - שיתוף - קבצים -- ייצא או ייצא כ...
+ניתן לראות [בסרטון הזה](https://youtu.be/Jb7tEKzlRdk)
 </details>
 
 <a id="מה-עושים-אם-הניתוב-האוטומטי-מסרב-לעבור-בקטע-דרך-ועושה-סיבוב-מיותר"/>
@@ -521,12 +526,8 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-נרשמים לאתר OSM ומתחילים לערוך את המפה. הסברים נוספים בסרטונים שהכינו הלל יקיר וגיא שחר: 
+נרשמים לאתר OSM ומתחילים לערוך את המפה. הסברים נוספים בסרטונים שהכינו הלל יקיר וגיא שחר בתחתית העמוד 
 
-1. [כלים בסיסיים](https://youtu.be/PUMTUC7i1XU)
-2. [עריכה מהקלטת  GPS](https://www.youtube.com/watch?v=S8eh2HTWuTk)
-3. [טיפול ב-relations](https://www.youtube.com/watch?v=HclH_MxXuUY)
-5. [תיוג שבילי אופניים ב-OSM](https://www.facebook.com/guy.shakhar/videos/10156349211909589/)
 </details>
 
 <a id="איך-להוסיף-באופן-פשוט-יותר-מסלולים-מסומנים-למפה"/>
@@ -563,7 +564,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-ראו בסרטון [הזה](https://www.facebook.com/guy.shakhar/videos/10156349211909589/).
+ראו [בסרטון הזה](https://www.facebook.com/guy.shakhar/videos/10156349211909589/).
 
 </details>
 
@@ -647,10 +648,11 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 
 ## סרטוני הדרכה נוספים
 
-- [איך מוסיפים מפה בהתאמה אישית?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
-- [איך מתכננים מסלול?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155138991564589/?type=2&theater) 
-- [איך שומרים לקובץ מסלול שקיים במפה?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10154694281899589/?type=2&theater)
+- [איך מוסיפים מפה בהתאמה אישית?].(https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 - [איך מפצלים ומאחדים מסלולים שונים?](https://www.facebook.com/guy.shakhar/videos/10155695168604589)
 - [איך אפשר לתייג את השמות, הכיוונים ודרגות הקושי של הסינגלים במפת האופניים?](https://www.facebook.com/guy.shakhar/videos/10156349211909589)
+- [כלים בסיסיים](https://youtu.be/PUMTUC7i1XU)
+- [עריכה מהקלטת GPS](https://www.youtube.com/watch?v=S8eh2HTWuTk)
+- [טיפול ב-relations](https://www.youtube.com/watch?v=HclH_MxXuUY)
 
 </div>
