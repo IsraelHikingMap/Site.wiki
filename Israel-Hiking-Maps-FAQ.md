@@ -490,7 +490,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 קוד האתר, האפליקציה והמפות עצמן משוחררים תחת רשיון CC BY-NC-SA 3.0. לשימוש מסחרי יש לפנות למחברים. אנחנו משתמשים במידע מ OpenStreetMap כפוף לרשיון ODbL. 
 ניתן להציג את המפה בתוך אתרים אחרים, בתאום עם המחברים, ע“י יצירת שיתוף וההכנסתו לקוד הבא: 
 
-<pre dir="ltr"><code>&lt;iframe src='https://israelhiking.osm.org.il/#!/?baselayer=Israel_MTB_Map&amp;url=YOUR LINK GOES HERE'
+<pre dir="ltr"><code>&lt;iframe src='https://israelhiking.osm.org.il/share/YOUR CLOUD SAVE GOES HERE'
         width='800' height='500' frameborder='5' scrolling='no'&gt;
 &lt;/iframe&gt;
 </code></pre>
@@ -505,7 +505,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-קיימים אתרים ותוכנות שלא תומכים בגרסאות חדשות יותר של פורמט המסלולים (GPX). במקרה כזה שמרו את המסלול בפורמט Single track GPX תחת ”שמירה בשם...“.
+קיימים אתרים ותוכנות שלא תומכים בגרסאות חדשות יותר של פורמט המסלולים (GPX). במקרה כזה שמרו את המסלול בפורמט Single track GPX תחת ”ייצוא כ...“.
 
 </details>
 
@@ -515,7 +515,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל על ידי [4cast LTD](https://4cast-solutions.com/). קבצים בפורמט hgt זמינים ב[גיטהב של המפה](/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER).
+נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל על ידי [4cast LTD](https://4cast-solutions.com/). קבצים בפורמט hgt זמינים [בגיטהב של המפה](/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER).
 </details>
 
 ## עריכת המפה
