@@ -3,6 +3,20 @@
 ![FAQ](https://user-images.githubusercontent.com/689201/83407993-8a066000-a41a-11ea-9018-1c717a59637c.png)
 # תשובות לשאלות נפוצות
 לחצו על השאלה ותגלו את התשובה
+
+## סרטוני הדרכה
+
+- [שימוש בסיסי ביותר במפה](https://youtu.be/KsYngGEPqRU)
+- [עקיבה, הקלטה וסטטיסטיקות נוספות](https://youtu.be/BtdPshrhwl8)
+- [מפות לשימוש לא מקוון](https://youtu.be/81h1QBK4ETM)
+- [פקד השכבות](https://youtu.be/qBAxccbmkCM)
+- [חיפוש ונקודות עניין ציבוריות](https://youtu.be/ZWft2wT_ZK0)
+- [תכנון מסלול בסיסי, גרף גבהים וסטטיסטיקות](https://youtu.be/gb1dp962Xag)
+- [שמירה בענן, שיתוף, קבצים](https://youtu.be/Jb7tEKzlRdk)
+- [נושאים אחרים בתפריט הראשי: אודות - מקרא, דיווח על בעיה, שפה](https://youtu.be/Oofd37y-Djg)
+- [נק׳ עניין ציבוריות - עריכה והוספה](https://youtu.be/EZ9jqQgpAXY)
+- [עריכת מסלול מתקדמת](https://youtu.be/yNDVfUA8y3o)
+
 ## רקע
 
 <a id="מהן-מטרות-הפרוייקט"/>
@@ -117,7 +131,7 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-המפות המקוונות מתעדכנות באופן רצוף כשמחזור עדכון נמשך כשעתיים. לעת עתה מפות הרסטר הישנות מתעדכנות אחת ליום.
+המפות המקוונות מתעדכנות באופן רצוף כשמחזור עדכון נמשך כשעתיים. לעת עתה מפות הרסטר הישנות מתעדכנות אחת לשבוע.
 </details>
 
 <a id="איך-משתמשים-במפות"/>
@@ -136,12 +150,9 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-לוחצים על כפתור המידע 
-<img height="16" width="16" src="https://github.com/encharm/Font-Awesome-SVG-PNG/raw/gh-pages/svg/info.svg" />
-ואז על לשונית ה“מקרא“.
+תפריט -- עוד... -- אודות - מקרא -- מקרא
 
-<img width="20%" src="https://user-images.githubusercontent.com/1304610/84197441-9a69ab00-aaaa-11ea-9e82-e84b805ce9ce.png"/>
-
+ניתן לראות [בסרטון הזה](https://youtu.be/Oofd37y-Djg)
 </details>
 
 <a id="אילו-שבילים-מוצגים-במפת-הטיולים-ומה-משמעות-הצבעים-השונים"/>
@@ -634,7 +645,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 "localhost"
 </details>
 
-## סרטוני הדרכה
+## סרטוני הדרכה נוספים
 
 - [איך מוסיפים מפה בהתאמה אישית?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 - [איך מתכננים מסלול?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155138991564589/?type=2&theater) 
