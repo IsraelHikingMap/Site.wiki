@@ -8,13 +8,13 @@ Topics to discuss:
 1. Transaction-based access to the GPS positions buffer ([#1427](https://github.com/IsraelHikingMap/Site/issues/1427))
 
 #### Harel's high priority issues
-1. Migrate to linux server
-1. Initial tutorial for new users
+1. Migrate to linux server - find and fix bugs
+1. Initial tutorial for new users - define pages
 1. Offline share create and update (requires offline routing)
 
 Topics to discuss:
+1. Oruxmaps mail
 1. Barrier error message ([#1478](https://github.com/IsraelHikingMap/Site/issues/1478))
-1. Videos
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
 1. Slope algorithm: ([#1413](https://github.com/IsraelHikingMap/Site/issues/1413)), ([#948](https://github.com/IsraelHikingMap/Site/issues/948)), ([#1463](https://github.com/IsraelHikingMap/Site/issues/1463
 ))
