@@ -13,6 +13,7 @@ Topics to discuss:
 
 Topics to discuss:
 1. Oruxmaps mail
+1. Heatmap from OSM data - https://github.com/bikedataproject/heatmap-tiles/issues/2
 1. Barrier error message ([#1478](https://github.com/IsraelHikingMap/Site/issues/1478))
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
 1. Slope algorithm: ([#1413](https://github.com/IsraelHikingMap/Site/issues/1413)), ([#948](https://github.com/IsraelHikingMap/Site/issues/948)), ([#1463](https://github.com/IsraelHikingMap/Site/issues/1463
