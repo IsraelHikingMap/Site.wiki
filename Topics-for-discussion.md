@@ -8,7 +8,6 @@ Topics to discuss:
 1. Transaction-based access to the GPS positions buffer ([#1427](https://github.com/IsraelHikingMap/Site/issues/1427))
 
 #### Harel's high priority issues
-1. Migrate to linux server - find and fix bugs
 1. Initial tutorial for new users - define pages
 1. Offline share create and update (requires offline routing)
 
