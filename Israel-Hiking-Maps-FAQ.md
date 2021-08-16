@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-![FAQ](https://user-images.githubusercontent.com/689201/83407993-8a066000-a41a-11ea-9018-1c717a59637c.png)
+![FAQ](https://user-images.githubusercontent.com/1304610/129617011-e8e73293-5467-4d50-bc19-13058f2e3513.jpg)
 # תשובות לשאלות נפוצות
 לחצו על השאלה ותגלו את התשובה
 
