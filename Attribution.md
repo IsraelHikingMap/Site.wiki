@@ -11,5 +11,10 @@ This page is here in order to list the attribution related to the site, map, til
  * Biking map style © Guy Shakhar
  * Public points and routes data from [iNature](https://inature.info/), [Nakeb](https://www.nakeb.co.il/), [Jeepolog](http://www.jeepolog.com/), [IBT](https://ibt.org.il/), [KKL](https://www.eyarok.org.il/bike/) and [Wikipedia](https://www.wikipedia.org/)
  * Other related software can be found [here](https://github.com/IsraelHikingMap/Site/blob/master/README.md)
-
+ * Lottie animations under CC license (These are great animation guys, Thanks!):
+    * [Animation by Sergey Riznyk on LottieFiles](https://lottiefiles.com/18981-warm-nature-scenery-with-trees) 
+    * [Animation by Denis Duarte on LottieFiles](https://lottiefiles.com/40448-select-your-language)
+    * [Animation by Isa Kadriu on LottieFiles](https://lottiefiles.com/65400-map-location)
+    * [Animation by Guillaume Will on LottieFiles](https://lottiefiles.com/65931-plan)
+    * [Animation by Maximilien Goupil de Bouillé on LottieFiles](https://lottiefiles.com/40253-gift-red)
  
