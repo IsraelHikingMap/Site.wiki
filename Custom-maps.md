@@ -5,7 +5,7 @@
 
 ### מפות עדכניות
 * [מפת OSM סטנדרטית](https://israelhiking.osm.org.il/share/nB1WXlmn19) - <span dir="ltr">© OpenStreetMap contributors</span>
-* [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/cSGUk0lVUJ)
+* [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
 * [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
 * [מפת OpenTopoMap](https://israelhiking.osm.org.il/share/SNWnAbpEJ1) - <span dir="ltr">Map data: © OpenStreetMap contributors, SRTM | Map display: © [OpenTopoMap](https://opentopomap.org/about) (CC-BY-SA)</span>
 
@@ -30,5 +30,5 @@
 * [מפה גיאולוגית מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/RkaIO3054Z)
 * [סקר קרקע מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/VZMYN6SBUr)
 * [זיהום אור NASA light pollution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
-* [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/r3WiumHmyv) - גזרת התעלה במלחמת יום הכיפורים
+* [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/QyoHN7nQe0) - גזרת התעלה במלחמת יום הכיפורים
 </div>
