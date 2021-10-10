@@ -31,4 +31,6 @@
 * [סקר קרקע מן המכון הגיאולוגי](https://israelhiking.osm.org.il/share/VZMYN6SBUr)
 * [זיהום אור NASA light pollution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
 * [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/QyoHN7nQe0) - גזרת התעלה במלחמת יום הכיפורים
+
+שכבות נוספות ניתן למצוא [כאן](https://qms.nextgis.com/) - יש לחפש tms, את הקישור יש לרשום בשורת הכתובת כאשר מוסיפים שכבה חדשה.
 </div>
