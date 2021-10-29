@@ -8,16 +8,12 @@ Topics to discuss:
 1. Transaction-based access to the GPS positions buffer ([#1427](https://github.com/IsraelHikingMap/Site/issues/1427))
 
 #### Harel's high priority issues
-1. Who uses us wiki page
-1. Initial tutorial for new users - define pages
-1. Offline share create and update (requires offline routing)
+1. Offline share create and update (requires offline routing ([#1636](https://github.com/IsraelHikingMap/Site/issues/1636)))
 
 Topics to discuss:
 1. Heatmap from OSM data - https://github.com/bikedataproject/heatmap-tiles/issues/2
-1. Barrier error message ([#1478](https://github.com/IsraelHikingMap/Site/issues/1478))
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
-1. Slope algorithm - currently being worked on: ([#1413](https://github.com/IsraelHikingMap/Site/issues/1413)), ([#948](https://github.com/IsraelHikingMap/Site/issues/948)), ([#1463](https://github.com/IsraelHikingMap/Site/issues/1463
-))
+1. Subscription cancellation
 
 #### Guy’s topics
 1. Optimizing google search - in particular "Israel hiking download"
