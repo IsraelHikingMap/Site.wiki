@@ -355,6 +355,17 @@ https://israelhiking.osm.org.il
 ![image](https://user-images.githubusercontent.com/1304610/100756292-c3ce1880-33f5-11eb-900f-f8a40e1ec789.png)
 </details>
 
+<a id="איך-משתמשים-במנוי-במכשיר-אחר"/>
+<details><summary><b>איך משתמשים במנוי במכשיר אחר?&emsp;
+<a href="#איך-משתמשים-במנוי-במכשיר-אחר">
+  <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
+</a></b></summary><br/>
+
+ניתן להשתמש במנוי עם אותו שם המשתמש בחנות האפליקציות ועם אותו שם המשתמש שלנו/OSM.   
+לא ניתן להשתמש ברכישה בחנות אפליקציות אחת, גוגל פליי או אפסטור, במכשירים שמחוברים לחנות אפליקציות אחרת.   
+השימוש במספר מכשירים במקביל בכפוף למגבלות השימוש המקביל של חנות האפליקציות שלכם.
+</details>
+
 <a id="איך-מקליטים-מסלול-עם-האפליקציה"/>
 <details><summary><b>איך מקליטים מסלול עם האפליקציה?&emsp;
 <a href="#איך-מקליטים-מסלול-עם-האפליקציה">
