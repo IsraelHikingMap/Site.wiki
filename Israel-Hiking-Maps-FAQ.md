@@ -135,7 +135,9 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-המפות המקוונות מתעדכנות באופן רצוף כשמחזור עדכון נמשך כשעתיים. לעת עתה מפות הרסטר הישנות מתעדכנות אחת לשבוע.
+- המפות המקוונות מתעדכנות באופן רצוף.
+- המפות למנויים לשימוש ללא רשת מתעדכנות כל יום.
+- לעת עתה מפות הרסטר הישנות מתעדכנות אחת לשבוע.
 </details>
 
 <a id="איך-משתמשים-במפות"/>
