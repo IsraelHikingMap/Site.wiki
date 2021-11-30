@@ -11,9 +11,10 @@ Topics to discuss:
 1. Offline share create and update (requires offline routing ([#1636](https://github.com/IsraelHikingMap/Site/issues/1636)))
 
 Topics to discuss:
+1. Paved/asfalt paths map representation
 1. Heatmap from OSM data - https://github.com/bikedataproject/heatmap-tiles/issues/2
+1. Image creation service
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
-1. Subscription cancellation
 
 #### Guy’s topics
 1. Optimizing google search - in particular "Israel hiking download"
