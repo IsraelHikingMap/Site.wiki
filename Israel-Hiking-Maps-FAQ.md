@@ -19,11 +19,11 @@
 - [עריכת מסלול מתקדמת](https://youtu.be/yNDVfUA8y3o)
 - [עריכת המפה ע״פ הקלטה](https://youtu.be/DV1v_LqPoac)
 
-#### סרטונים נוספים מאת גיא שחר<a href="#סרטונים-נוספים-מאת-גיא-שחר"> <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
+#### סרטונים נוספים מאת גיא שחר<a href="#סרטונים-נוספים-מאת-גיא-שחר-"> <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
 - [איך מוסיפים מפה בהתאמה אישית?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 - [איך מפצלים ומאחדים מסלולים שונים?](https://www.facebook.com/guy.shakhar/videos/10155695168604589)
 - [איך אפשר לתייג את השמות, הכיוונים ודרגות הקושי של הסינגלים במפת האופניים?](https://www.facebook.com/guy.shakhar/videos/10156349211909589)
-#### עריכת המפה מאת הלל יקיר<a href="#עריכת-המפה-מאת-הלל-יקיר"> <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
+#### עריכת המפה מאת הלל יקיר<a href="#עריכת-המפה-מאת-הלל-יקיר-"> <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
 - [כלים בסיסיים](https://youtu.be/PUMTUC7i1XU)
 - [עריכה מהקלטת GPS](https://www.youtube.com/watch?v=S8eh2HTWuTk)
 - [טיפול ב-relations](https://www.youtube.com/watch?v=HclH_MxXuUY)
