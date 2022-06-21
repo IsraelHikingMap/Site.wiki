@@ -30,9 +30,9 @@
 
 ## רקע
 
-<a id="מהן-מטרות-הפרוייקט"/>
-<details><summary><b>מהן מטרות הפרוייקט?&emsp;
-<a href="#מהן-מטרות-הפרוייקט">
+<a id="מהן-מטרות-המיזם"/>
+<details><summary><b>מהן מטרות המיזם?&emsp;
+<a href="#מהן-מטרות-המיזם">
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
@@ -41,9 +41,9 @@
 - לעודד מיפוי קהילתי של נקודות עיניין למטיילים, שבילי הליכה, רכיבה ונסיעה.
 </details>
 
-<a id="מי-עומד-מאחורי-הפרוייקט"/>
-<details><summary><b>מי עומד מאחורי הפרוייקט?&emsp;
-<a href="#מי-עומד-מאחורי-הפרוייקט">
+<a id="מי-עומד-מאחורי-המיזם"/>
+<details><summary><b>מי עומד מאחורי המיזם?&emsp;
+<a href="#מי-עומד-מאחורי-המיזם">
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
@@ -56,7 +56,7 @@
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-[OpenStreetMap](http://www.openstreetmap.org/) או בקיצור OSM, היא הויקיפדיה של עולם המפות. זהו פרויקט שיתופי ליצירת מאגר מידע גיאוגרפי חופשי בכיסוי עולמי. המידע נערך על ידי משתמשים מתנדבים בעזרת נתוני GPS ותצלומי לווין חופשיים. ממאגר המידע של OSM ניתן לייצר מפות מסוגים שונים, כגון מפות תחבורה, או שימושי קרקע. המפות הספציפיות שלנו מדגישות מידע למטיילים ולרוכבים. המידע מ OSM זמין להורדה ולשימוש בחינם לפי רשיון [ODbL](https://opendatacommons.org/licenses/odbl/index.html).
+[OpenStreetMap](http://www.openstreetmap.org/) או בקיצור OSM, היא הויקיפדיה של עולם המפות. זהו מיזם שיתופי ליצירת מאגר מידע גיאוגרפי חופשי בכיסוי עולמי. המידע נערך על ידי משתמשים מתנדבים בעזרת נתוני GPS ותצלומי לווין חופשיים. ממאגר המידע של OSM ניתן לייצר מפות מסוגים שונים, כגון מפות תחבורה, או שימושי קרקע. המפות הספציפיות שלנו מדגישות מידע למטיילים ולרוכבים. המידע מ OSM זמין להורדה ולשימוש בחינם לפי רשיון [ODbL](https://opendatacommons.org/licenses/odbl/index.html).
 </details>
 
 <a id="מהי-כתובת-אתר-המפות-החופשיות"/>
@@ -449,7 +449,7 @@ https://israelhiking.osm.org.il
 
 </details>
 
-## שימוש במשאבי הפרוייקט באתרים ואפליקציות חיצוניים
+## שימוש במשאבי המיזם באתרים ואפליקציות חיצוניים
 
 <a id="האם-זה-בחינם"/>
 <details><summary><b>האם זה בחינם?&emsp;
@@ -523,9 +523,9 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 ישנן חלופות אחרות מבוססות OSM:[המפות ההולנדיות החופשיות](http://garmin.openstreetmap.nl/), [מפות הטיול בתשלום של גארמין](https://buy.garmin.com/en-US/US/p/688708) (כולל סמ"ש), ומפות האופניים של [Trailforks](https://www.trailforks.com/tools/garminmaps/), אבל הן אינן קשורות אלינו.
 </details>
 
-<a id="איך-ניתן-להשתמש-במפות-באתרים-ובפרוייקטים-אחרים"/>
-<details><summary><b>איך ניתן להשתמש במפות באתרים ובפרוייקטים אחרים?&emsp;
-<a href="#איך-ניתן-להשתמש-במפות-באתרים-ובפרוייקטים-אחרים">
+<a id="איך-ניתן-להשתמש-במפות-באתרים-ובמיזמים-אחרים"/>
+<details><summary><b>איך ניתן להשתמש במפות באתרים ובמיזמים אחרים?&emsp;
+<a href="#איך-ניתן-להשתמש-במפות-באתרים-ובמיזמים-אחרים">
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
@@ -636,9 +636,9 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 
 ## תמיכה נוספת
 
-<a id="מהי-כתובת-קבוצת-הפייסבוק-של-הפרוייקט"/>
-<details><summary><b>מהי כתובת קבוצת הפייסבוק של הפרוייקט?&emsp;
-<a href="#מהי-כתובת-קבוצת-הפייסבוק-של-הפרוייקט">
+<a id="מהי-כתובת-קבוצת-הפייסבוק-של-המיזם"/>
+<details><summary><b>מהי כתובת קבוצת הפייסבוק של המיזם?&emsp;
+<a href="#מהי-כתובת-קבוצת-הפייסבוק-של-המיזם">
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
@@ -652,7 +652,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 </a></b></summary><br/>
 
 תן לקבוצה יותר ממה שאתה לוקח.    
-מותר להעלות לקבוצת הפייסבוק שאלות על הפרויקט ועל OSM וחומר כללי שקשור לניווט, מיפוי וטיול.  
+מותר להעלות לקבוצת הפייסבוק שאלות על המיזם ועל OSM וחומר כללי שקשור לניווט, מיפוי וטיול.  
 פרסומים מסחריים(*) מותרים רק אחרי קבלת אישור המנהלים.    
 פרסומים לא מאושרים, פרסומים פוליטיים וספאם יוסרו והמפרסמים יחסמו.    
 \* כל פוסט שיש לו נגיעה לכסף הוא פעילות מסחרית.
@@ -664,7 +664,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-אפשר לעקוב אחרי כל חלקי הפיתוח בדף הפרוייקט בגיטהאב.
+אפשר לעקוב אחרי כל חלקי הפיתוח בדף המיזם בגיטהאב.
 [בדף הנושאים של האתר והאפליקציה](https://github.com/IsraelHikingMap/Site/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) אפשר לדווח על באגים ולבקש יכולות חדשות שקשורים להם.
 [בדף הנושאים של המפה](https://github.com/IsraelHikingMap/VectorMap/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) אפשר לדווח על באגים ולבקש יכולות חדשות שקשורים לה.
 #### איך מדווחים
