@@ -1,6 +1,6 @@
 Once a year there's a need to update the apple certificate due to expiration.
 The following are the steps that needs to be done:
-1. In XCode, open the IHM account and add a distribution certificate
+1. In XCode, open preferences, select accounts, select the IHM account, click the "+" at the bottom and add a distribution certificate
 1. Go to https://developer.apple.com/account/resources/certificates/list and make sure there's a valid certificate that did not expire
 1. Go to the profiles and edit the provisioning profiles to use the new certificate
 1. Download the provisioning profiles
