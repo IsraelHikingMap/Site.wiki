@@ -595,7 +595,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-[ניתן לראות [בסרטון הזה(https://youtu.be/EZ9jqQgpAXY)
+ניתן לראות [בסרטון הזה](https://youtu.be/EZ9jqQgpAXY)
 
 </details>
 
