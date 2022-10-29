@@ -9,7 +9,7 @@ For easy nesting of file in Visual Studio follow the changes describe in the [fo
 * [Tests](#tests)
 
 ## Graphhopper and Elastic Search
-* Open powershell or any commnad prompt in the root folder - this will make sure the following services are always up and runnning, even after restart.
+* Open powershell or any command prompt in the root folder - this will make sure the following services are always up and running, even after restart.
 * Run `gh-update.ps1` to create a routing database
 * Run `docker-compose up -d graphhopper`
 * Run `docker-compose up -d elasticsearch`
@@ -18,7 +18,7 @@ For easy nesting of file in Visual Studio follow the changes describe in the [fo
 In order to regenerate the client code on every change use the following command inside `IsraelHiking.Web` folder:
 `npm run build:watch`
 This will keep the `wwwroot` typescript transpiled files up-to-date so you can change the code and instantly see the changes.
-You can run it inside Visual Studio using the NPM Task Runner extesion.
+You can run it inside Visual Studio using the NPM Task Runner extension.
 
 ## OSM data update
 
