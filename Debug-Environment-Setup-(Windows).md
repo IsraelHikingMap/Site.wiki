@@ -1,4 +1,4 @@
-The [setup instructions](https://github.com/IsraelHikingMap/Site/blob/master/README.md#setting-up-the-project-for-development-windows) are enabling the build of the project and some debugging. Full debugging of the site requires additional settings.
+The [setup instructions](https://github.com/IsraelHikingMap/Site/blob/main/README.md#setting-up-the-project-for-site-development-to-setup-ios-and-android-follow-the-cordova-guide) are enabling the build of the project and some debugging. Full debugging of the site requires additional settings.
 
 For easy nesting of file in Visual Studio follow the changes describe in the [following comment](https://github.com/aspnet/Tooling/issues/889#issuecomment-326766217).
 
