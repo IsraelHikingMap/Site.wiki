@@ -5,9 +5,9 @@ The main flow can be found in the following class `AddibleGpxLinesFinderService`
 
 2. Find missing lines (create initial candidates) - this step removes all the points that are close to existing lines. we use a 30 meter radius. and then removes short lines - we use 200 meters lines and above. here's an example of the results of a missing lines:
 
-![red](https://placehold.it/15/ff0000/000000?text=+) red are the candidates
-![blue](https://placehold.it/15/0000ff/000000?text=+) blue is the original trace
-![green](https://placehold.it/15/00ff00/000000?text=+) green is the existing line with the 30 meters radius:
+$\color{red}{red}$ are the candidates
+$\color{blue}{blue}$ is the original trace
+$\color{green}{green}$ is the existing line with the 30 meters radius
 
 ![image](https://user-images.githubusercontent.com/3269297/34457508-102bd930-edbb-11e7-8ce4-9ad98fa5ee40.png)
 
