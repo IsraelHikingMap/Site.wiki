@@ -50,11 +50,14 @@ _נרשמים חדשים למאפבוקס יתבקשו להכנים פרטי כ�
 * לחצו על "הוספת מפת בסיס".
   * שם: `Mapbox sattelite`
   * כתובת: `https://b.tiles.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg?access_token=<Default public token>`   
-    כאשר במקום `<Default public token>` רישמו את הערך שהעתקתם מאתר מאפבוקס
+    כאשר במקום `<Default public token>` רישמו את הערך שהעתקתם מאתר מאפבוקס.
   * בשלב זה יופיע צילום לדוגמה בתחתית החלונית. אם הוא לא מופיע, בידקו שלא טעיתם בהעתקת הכתובת או ה `<Default public token>`
   * זום מינימלי: `0`
   * זום מקסימלי: `19`
   * לחצו על כפתור ה `V` בתחתית החלונית.
 * כעת תופיע לכם בתפריט השכבות מפת בסיס חדשה בשם `Mapbox sattelite`.
+
+לאחר ההרשמה ניתן לראות את מצב הניצול של ההקצבה החופשית החודשית באותו [אתר מאפבוקס](https://account.mapbox.com/).   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/1304610/213997251-de774bd8-6b3c-4415-9d99-53fc61455a42.png)
 
 </div>
