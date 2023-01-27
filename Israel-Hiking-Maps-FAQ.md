@@ -19,6 +19,10 @@
 - [עריכת מסלול מתקדמת](https://youtu.be/yNDVfUA8y3o)
 - [עריכת המפה ע״פ הקלטה](https://youtu.be/DV1v_LqPoac)
 
+#### הקלטה של מפגש היכרות עם הפרוייקט בזום
+חלק מהממשק הוסתר ע״י הוידֿאו ולכן מומלץ להיעזר בסרטונים הנ״ל להשלמת החסר.<br/>
+[לצפייה לחצו כאן](https://youtu.be/9AimsqGnJ0o)
+
 #### סרטונים נוספים מאת גיא שחר<a href="#סרטונים-נוספים-מאת-גיא-שחר-"> <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
 - [איך מוסיפים מפה בהתאמה אישית?](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 - [איך מפצלים ומאחדים מסלולים שונים?](https://www.facebook.com/guy.shakhar/videos/10155695168604589)
