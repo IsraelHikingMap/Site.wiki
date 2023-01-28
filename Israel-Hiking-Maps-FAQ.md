@@ -214,6 +214,16 @@ https://israelhiking.osm.org.il
 
 </details>
 
+<a id="איך-מונעים-מהמפה-לקפוץ-למקומי-הנוכחי-בזמן-תכנון-מסלול"/>
+<details><summary><b>איך מונעים מהמפה לקפוץ למקומי הנוכחי בזמן תכנון מסלול?&emsp;
+<a href="#איך-מונעים-מהמפה-לקפוץ-למקומי-הנוכחי-בזמן-תכנון-מסלול">
+  <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
+</a></b></summary><br/>
+
+מפסיקים את המעקב אחרי מיקום ה GPS על ידי לחיצה על כפתור הכוונת בצד שמאל למעלה.
+
+</details>
+
 <a id="איך-הופכים-כיוון-של-מסלול"/>
 <details><summary><b>איך הופכים כיוון של מסלול?&emsp;
 <a href="#איך-הופכים-כיוון-של-מסלול">
