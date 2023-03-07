@@ -1,22 +1,22 @@
 # Terms of Service
 
-These terms and conditions ("Terms", "Agreement") are an agreement between “Israel Hiking Map” ("Israel Hiking Map", "us", "we" or "our") and you ("User", "you" or "your"). This Agreement sets forth the general terms and conditions of your use of the Israel Hiking Map mobile application and any of its products or services (collectively, "Mobile Application" or "Services").
+These terms and conditions ("Terms", "Agreement") are an agreement between “Israel Hiking Map” ("Israel Hiking Map", "us", "we" or "our") and you ("User", "you" or "your"). This Agreement sets forth the general terms and conditions of your use of the Israel Hiking Map mobile application, the Israel Hiking Map website and any of its products or services (collectively, "Services").
 
 ## Accounts and membership
 
-If you create an account in OpenStreetMap using the Mobile Application you must accept OpenStreetMap’s disclaimer and accept its copyright rules.  You are responsible for maintaining the security of your account and you are fully responsible for all activities that occur under the account and any other actions taken in connection with it. We will not be liable for any acts or omissions by you, including any damages of any kind incurred as a result of such acts or omissions.
+If you create an account in OpenStreetMap using the Services you must accept OpenStreetMap’s disclaimer and accept its copyright rules.  You are responsible for maintaining the security of your account and you are fully responsible for all activities that occur under the account and any other actions taken in connection with it. We will not be liable for any acts or omissions by you, including any damages of any kind incurred as a result of such acts or omissions.
 
 ## Backups
 
-We are not responsible for Content residing in the Mobile Application. In no event shall we be held liable for any loss of any Content. It is your sole responsibility to maintain appropriate backup of your Content. Notwithstanding the foregoing, on some occasions and in certain circumstances, with absolutely no obligation, we may be able to restore some or all of your data that has been deleted as of a certain date and time when we may have backed up data for our own purposes. We make no guarantee that the data you need will be available.
+We are not responsible for Content residing in the Services. In no event shall we be held liable for any loss of any Content. It is your sole responsibility to maintain appropriate backup of your Content. Notwithstanding the foregoing, on some occasions and in certain circumstances, with absolutely no obligation, we may be able to restore some or all of your data that has been deleted as of a certain date and time when we may have backed up data for our own purposes. We make no guarantee that the data you need will be available.
 
 ## Links to external websites
 
-Although this Mobile Application may link to other websites, we are not, directly or indirectly, implying any approval, association, sponsorship, endorsement, or affiliation with any linked entities, unless specifically stated herein. Some of the links in the Mobile Application may be "affiliate links". This means if you click on the link and purchase an item, Israel Hiking Map will receive an affiliate commission. We are not responsible for examining or evaluating, and we do not warrant the offerings of, any businesses or individuals or the content of their mobile applications. We do not assume any responsibility or liability for the actions, products, services, and content of any other third-parties. You should carefully review the legal statements and other conditions of use of any mobile application which you access through a link from this Mobile Application. Your linking to any other off-site mobile applications is at your own risk.
+Although these Services may link to other websites, we are not, directly or indirectly, implying any approval, association, sponsorship, endorsement, or affiliation with any linked entities, unless specifically stated herein. Some of the links in the Services may be "affiliate links". This means if you click on the link and purchase an item, Israel Hiking Map will receive an affiliate commission. We are not responsible for examining or evaluating, and we do not warrant the offerings of, any businesses or individuals or the content of their mobile applications or websites. We do not assume any responsibility or liability for the actions, products, services, and content of any other third-parties. You should carefully review the legal statements and other conditions of use of any mobile application and website which you access through a link from our Services. Your linking to any others' mobile applications and websites is at your own risk.
 
 ## Intellectual property rights
 
-This Agreement does not transfer to you any intellectual property owned by Israel Hiking Map or third-parties, and all rights, titles, and interests in and to such property will remain (as between the parties) solely with Israel Hiking Map. All trademarks, service marks, graphics and logos used in connection with our Mobile Application or Services, are trademarks or registered trademarks of Israel Hiking Map or Israel Hiking Map licensors. Other trademarks, service marks, graphics and logos used in connection with our Mobile Application or Services may be the trademarks of other third-parties. Your use of our Mobile Application and Services grants you no right or license to reproduce or otherwise use any Israel Hiking Map or third-party trademarks.
+This Agreement does not transfer to you any intellectual property owned by Israel Hiking Map or third-parties, and all rights, titles, and interests in and to such property will remain (as between the parties) solely with Israel Hiking Map. All trademarks, service marks, graphics and logos used in connection with our Services, are trademarks or registered trademarks of Israel Hiking Map or Israel Hiking Map licensors. Other trademarks, service marks, graphics and logos used in connection with our Services may be the trademarks of other third-parties. Your use of our Services grants you no right or license to reproduce or otherwise use any Israel Hiking Map or third-party trademarks.
 
 ## Limitation of liability
 
@@ -24,38 +24,38 @@ To the fullest extent permitted by applicable law, in no event will Israel Hikin
 
 ## Changes and amendments
 
-We reserve the right to modify this Agreement or its policies relating to the Mobile Application or Services at any time, effective upon posting of an updated version of this Agreement in the Mobile Application. When we do, we will revise the updated date at the bottom of this page. Continued use of the Mobile Application after any such changes shall constitute your consent to such changes. 
+We reserve the right to modify this Agreement or its policies relating to the Services at any time, effective upon posting of an updated version of this Agreement in the mobile application or website. When we do, we will revise the updated date at the bottom of this page. Continued use of the Services after any such changes shall constitute your consent to such changes. 
 
 ## Acceptance of these terms
 
-You acknowledge that you have read this Agreement and agree to all its terms and conditions. By using the Mobile Application or its Services you agree to be bound by this Agreement. If you do not agree to abide by the terms of this Agreement, you are not authorized to use or access the Mobile Application and its Services.
+You acknowledge that you have read this Agreement and agree to all its terms and conditions. By using the Services you agree to be bound by this Agreement. If you do not agree to abide by the terms of this Agreement, you are not authorized to use or access the Services.
 
 # Privacy policy
 
-This privacy policy ("Policy") describes how Mobile Application Developer ("Mobile Application Developer", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide in the Israel Hiking Map mobile application and any of its products or services (collectively, "Mobile Application" or "Services").
+This privacy policy ("Policy") describes how “Israel Hiking Map” ("Israel Hiking Map", "we", "us" or "our") collects, protects and uses the personally identifiable information ("Personal Information") you ("User", "you" or "your") may provide in the Israel Hiking Map mobile application, the Israel Hiking Map website and any of its products or services (collectively, "Services").
 
 It also describes the choices available to you regarding our use of your Personal Information and how you can access and update this information. This Policy does not apply to the practices of companies that we do not own or control, or to individuals that we do not employ or manage.
 
 ## Automatic collection of information
 
-When you open the Mobile Application our servers automatically record information that your device sends. This data may include information such as your device's IP address and location, device name and version, operating system type and version, language preferences, information you search for in our Mobile Application, access times and dates, and other statistics.
+When you open the the Services our servers automatically record information that your device sends. This data may include information such as your device's IP address and location, device name and version, operating system type and version, language preferences, information you search for in our mobile application and website, access times and dates, and other statistics.
 
-Information collected automatically is used only to identify potential cases of abuse and establish statistical information regarding Mobile Application traffic and usage. This statistical information is not otherwise aggregated in such a way that would identify any particular user of the system.
+Information collected automatically is used only to identify potential cases of abuse and establish statistical information regarding Services traffic and usage. This statistical information is not otherwise aggregated in such a way that would identify any particular user of the system.
 
 ## Collection of personal information
 
-You can visit the Mobile Application without telling us who you are or revealing any information by which someone could identify you as a specific, identifiable individual. If, however, you wish to use some of the Mobile Application's features, you will be asked to provide certain Personal Information (for example, your name and e-mail address). We receive and store any information you knowingly provide to us when you create an account, publish content, make a purchase, or fill any online forms in the Mobile Application. When required, this information may include the following:
+You can visit the the Services without telling us who you are or revealing any information by which someone could identify you as a specific, identifiable individual. If, however, you wish to use some of the Services' features, you will be asked to provide certain Personal Information (for example, your name and e-mail address). We receive and store any information you knowingly provide to us when you create an account, publish content, make a purchase, or fill any online forms in the Services. When required, this information may include the following:
 
 *   Account details such as user name, unique user ID, password, etc.
 *   Geolocation data of the mobile device such as latitude and longitude.
 *   Certain features on the mobile device such as contacts, calendar, gallery, etc.
 *   Any other materials you willingly submit to us such as articles, images, feedback, etc.
 
-You can choose not to provide us with your Personal Information, but then you may not be able to take advantage of some of the Mobile Application's features. Users who are uncertain about what information is mandatory are welcome to contact us.
+You can choose not to provide us with your Personal Information, but then you may not be able to take advantage of some of the Services' features. Users who are uncertain about what information is mandatory are welcome to contact us.
 
 ## Managing personal information
 
-You are able to delete certain Personal Information we have about you. The Personal Information you can delete may change as the Mobile Application or Services change. When you delete Personal Information, however, we may maintain a copy of the unrevised Personal Information in our records for the duration necessary to comply with our obligations to our affiliates and partners, and for the purposes described below. If you would like to delete your Personal Information or permanently delete your account, please contact us.
+You are able to delete certain Personal Information we have about you. The Personal Information you can delete may change as the Services change. When you delete Personal Information, however, we may maintain a copy of the unrevised Personal Information in our records for the duration necessary to comply with our obligations to our affiliates and partners, and for the purposes described below. If you would like to delete your Personal Information or permanently delete your account, please contact us.
 
 ## Storing personal information
 
@@ -63,7 +63,7 @@ We will retain and use your Personal Information for the period necessary to com
 
 ## Use and processing of collected information
 
-In order to make our Mobile Application and Services available to you, or to meet a legal obligation, we need to collect and use certain Personal Information. If you do not provide the information that we request, we may not be able to provide you with the requested products or services. Some of the information we collect is directly from you via our Mobile Application. However, we may also collect Personal Information about you from other sources such as social media, emails, etc. Any of the information we collect from you may be used for the following purposes:
+In order to make our Services available to you, or to meet a legal obligation, we need to collect and use certain Personal Information. If you do not provide the information that we request, we may not be able to provide you with the requested products or services. Some of the information we collect is directly from you via our Services. However, we may also collect Personal Information about you from other sources such as social media, emails, etc. Any of the information we collect from you may be used for the following purposes:
 
 *   Create and manage user accounts
 *   Fulfill and manage orders
@@ -74,9 +74,9 @@ In order to make our Mobile Application and Services available to you, or to mee
 *   Enforce terms and conditions and policies
 *   Protect from abuse and malicious users
 *   Respond to legal requests and prevent harm
-*   Run and operate our Mobile Application and Services
+*   Run and operate our Services
 
-Processing your Personal Information depends on how you interact with our Mobile Application, where you are located in the world and if one of the following applies: (i) You have given your consent for one or more specific purposes. This, however, does not apply, whenever the processing of Personal Information is subject to California Consumer Privacy Act or European data protection law; (ii) Provision of information is necessary for the performance of an agreement with you and/or for any pre-contractual obligations thereof; (iii) Processing is necessary for compliance with a legal obligation to which you are subject; (iv) Processing is related to a task that is carried out in the public interest or in the exercise of official authority vested in us; (v) Processing is necessary for the purposes of the legitimate interests pursued by us or by a third party.
+Processing your Personal Information depends on how you interact with our Services, where you are located in the world and if one of the following applies: (i) You have given your consent for one or more specific purposes. This, however, does not apply, whenever the processing of Personal Information is subject to California Consumer Privacy Act or European data protection law; (ii) Provision of information is necessary for the performance of an agreement with you and/or for any pre-contractual obligations thereof; (iii) Processing is necessary for compliance with a legal obligation to which you are subject; (iv) Processing is related to a task that is carried out in the public interest or in the exercise of official authority vested in us; (v) Processing is necessary for the purposes of the legitimate interests pursued by us or by a third party.
 
 Note that under some legislations we may be allowed to process information until you object to such processing (by opting out), without having to rely on consent or any other of the following legal bases below. In any case, we will be happy to clarify the specific legal basis that applies to the processing, and in particular whether the provision of Personal Information is a statutory or contractual requirement, or a requirement necessary to enter into a contract.
 
@@ -102,19 +102,19 @@ In addition to the rights as explained in this Privacy Policy, California reside
 
 ## Billing and payments
 
-In case of services requiring payment, we request credit card or other payment account information, which will be used solely for processing payments. Your purchase transaction data is stored only as long as is necessary to complete your purchase transaction. After that is complete, your purchase transaction information is deleted. All direct payment gateways adhere to the latest security standards as managed by the PCI Security Standards Council, which is a joint effort of brands like Visa, MasterCard, American Express and Discover. Sensitive and private data exchange happens over a SSL secured communication channel and is encrypted and protected with digital signatures, and our Mobile Application is also in compliance with PCI vulnerability standards in order to create as secure of an environment as possible for Users. Scans for malware are performed on a regular basis for additional security and protection.
+In case of services requiring payment, the purchase will be done using a relevant application store ("Store") and under its sole responsibility and their terms and conditions. We do not request or have access to any credit card or other payment account information. The Store is also responsible for providing us with confirmation of your eligibility for purchased services.
 
 ## Privacy of children
 
-We recognize the need to provide further privacy protections with respect to Personal Information we may collect from children and take many special precautions to protect the privacy of children. We do not require a child to disclose more information than is reasonably necessary to use the Mobile Application and Services. We encourage children to consult with their parents before submitting any information to any Mobile Application, including Israel Hiking Map. We believe parents should be involved in the online activities of their children and suggest that parents do their best to provide their children with a safe and friendly online environment.
+We recognize the need to provide further privacy protections with respect to Personal Information we may collect from children and take many special precautions to protect the privacy of children. We do not require a child to disclose more information than is reasonably necessary to use the Services. We encourage children to consult with their parents before submitting any information to any mobile application and website, including Israel Hiking Map. We believe parents should be involved in the online activities of their children and suggest that parents do their best to provide their children with a safe and friendly online environment.
 
 ## Affiliates
 
 We may disclose information about you to our affiliates for the purpose of being able to offer you related or additional products and services. Any information relating to you that we provide to our affiliates will be treated by those affiliates in accordance with the terms of this Privacy Policy.
 
-## Links to other mobile applications
+## Links to other mobile applications and websites
 
-Our Mobile Application contains links to other mobile applications that are not owned or controlled by us. Please be aware that we are not responsible for the privacy practices of such other mobile applications or third-parties. We encourage you to be aware when you leave our Mobile Application and to read the privacy statements of each and every mobile application that may collect Personal Information.
+Our Services contains links to other mobile applications and websites that are not owned or controlled by us. Please be aware that we are not responsible for the privacy practices of such other mobile applications, websites or third-parties. We encourage you to be aware when you leave our mobile application and website, and to read the privacy statements of each and every mobile application and website that may collect Personal Information.
 
 ## OpenStreetMap
 
@@ -126,11 +126,11 @@ We may disclose information about you to Wikimedia Commons for the purpose of be
 
 ## Information security
 
-We secure information you provide on computer servers in a controlled, secure environment, protected from unauthorized access, use, or disclosure. We maintain reasonable administrative, technical, and physical safeguards in an effort to protect against unauthorized access, use, modification, and disclosure of Personal Information in its control and custody. However, no data transmission over the Internet or wireless network can be guaranteed. Therefore, while we strive to protect your Personal Information, you acknowledge that (i) there are security and privacy limitations of the Internet which are beyond our control; (ii) the security, integrity, and privacy of any and all information and data exchanged between you and our Mobile Application cannot be guaranteed; and (iii) any such information and data may be viewed or tampered with in transit by a third-party, despite best efforts.
+We secure information you provide on computer servers in a controlled, secure environment, protected from unauthorized access, use, or disclosure. We maintain reasonable administrative, technical, and physical safeguards in an effort to protect against unauthorized access, use, modification, and disclosure of Personal Information in its control and custody. However, no data transmission over the Internet or wireless network can be guaranteed. Therefore, while we strive to protect your Personal Information, you acknowledge that (i) there are security and privacy limitations of the Internet which are beyond our control; (ii) the security, integrity, and privacy of any and all information and data exchanged between you and our Services cannot be guaranteed; and (iii) any such information and data may be viewed or tampered with in transit by a third-party, despite best efforts.
 
 ## Data breach
 
-In the event we become aware that the security of the Mobile Application has been compromised or users Personal Information has been disclosed to unrelated third parties as a result of external activity, including, but not limited to, security attacks or fraud, we reserve the right to take reasonably appropriate measures, including, but not limited to, investigation and reporting, as well as notification to and cooperation with law enforcement authorities. In the event of a data breach, we will make reasonable efforts to notify affected individuals if we believe that there is a reasonable risk of harm to the user as a result of the breach or if notice is otherwise required by law. When we do, we will post a notice in the Mobile Application.
+In the event we become aware that the security of the Services has been compromised or users Personal Information has been disclosed to unrelated third parties as a result of external activity, including, but not limited to, security attacks or fraud, we reserve the right to take reasonably appropriate measures, including, but not limited to, investigation and reporting, as well as notification to and cooperation with law enforcement authorities. In the event of a data breach, we will make reasonable efforts to notify affected individuals if we believe that there is a reasonable risk of harm to the user as a result of the breach or if notice is otherwise required by law. When we do, we will post a notice in the Services.
 
 ## Legal disclosure
 
@@ -138,14 +138,14 @@ We will disclose any information we collect, use or receive if required or permi
 
 ## Changes and amendments
 
-We may update this Privacy Policy from time to time in our discretion and will notify you of any material changes to the way in which we treat Personal Information. When changes are made, we will revise the updated date at the bottom of this page. We may also provide notice to you in other ways in our discretion, such as through contact information you have provided. Any updated version of this Privacy Policy will be effective immediately upon the posting of the revised Privacy Policy unless otherwise specified. Your continued use of the Mobile Application or Services after the effective date of the revised Privacy Policy (or such other act specified at that time) will constitute your consent to those changes. However, we will not, without your consent, use your Personal Data in a manner materially different than what was stated at the time your Personal Data was collected.
+We may update this Privacy Policy from time to time in our discretion and will notify you of any material changes to the way in which we treat Personal Information. When changes are made, we will revise the updated date at the bottom of this page. We may also provide notice to you in other ways in our discretion, such as through contact information you have provided. Any updated version of this Privacy Policy will be effective immediately upon the posting of the revised Privacy Policy unless otherwise specified. Your continued use of the Services after the effective date of the revised Privacy Policy (or such other act specified at that time) will constitute your consent to those changes. However, we will not, without your consent, use your Personal Data in a manner materially different than what was stated at the time your Personal Data was collected.
 
 ## Acceptance of this policy
 
-You acknowledge that you have read this Policy and agree to all its terms and conditions. By using the Mobile Application or its Services you agree to be bound by this Policy. If you do not agree to abide by the terms of this Policy, you are not authorized to use or access the Mobile Application and its Services.
+You acknowledge that you have read this Policy and agree to all its terms and conditions. By using the Services you agree to be bound by this Policy. If you do not agree to abide by the terms of this Policy, you are not authorized to use or access the Services.
 
 ## Contacting us
 
 If you would like to contact us to understand more about this Policy or wish to contact us concerning any matter relating to individual rights and your Personal Information, you may send an email to IsraelHikingMap@gmail.com
 
-This document was last updated on March 18, 2020
+This document was last updated on March 06, 2023
