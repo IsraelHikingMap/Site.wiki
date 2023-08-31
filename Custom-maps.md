@@ -8,7 +8,9 @@
 * [מפת OSM סטנדרטית](https://israelhiking.osm.org.il/share/nB1WXlmn19) - <span dir="ltr">© OpenStreetMap contributors</span>
 * [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
 * [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
+<!-- OpenTopoMap now uses `strict-origin-when-cross-origin` CORS policy
 * [מפת OpenTopoMap](https://israelhiking.osm.org.il/share/SNWnAbpEJ1) - <span dir="ltr">Map data: © OpenStreetMap contributors, SRTM | Map display: © [OpenTopoMap](https://opentopomap.org/about) (CC-BY-SA)</span>
+-->
 
 ###  מפות היסטוריות 
 
