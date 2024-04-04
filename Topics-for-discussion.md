@@ -9,9 +9,7 @@ Topics to discuss:
 1. Offline share create and update (requires offline routing ([#1636](https://github.com/IsraelHikingMap/Site/issues/1636)))
 
 Topics to discuss:
-1. Heatmap from OSM data - https://github.com/bikedataproject/heatmap-tiles/issues/2
 1. Thumbnails of shares ([#1202](https://github.com/IsraelHikingMap/Site/issues/1202))
-1. Image creation service? Is the current one not good enough?
 
 
 Reminder for things that can be done to improve presence:
