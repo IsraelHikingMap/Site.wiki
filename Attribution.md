@@ -12,7 +12,7 @@ This page is here in order to list the attribution related to the site, map, til
  * Public points and hiking routes by permission from [iNature](https://inature.info/) and [Nakeb](https://www.nakeb.co.il/)
  * Public 4WD routes and ascends information by permission from [Jeepolog](http://www.jeepolog.com/)
  * Public points from [Wikipedia](https://www.wikipedia.org/) under [Creative Commons Attribution-ShareAlike 3.0 Unported License](https://creativecommons.org/licenses/by-sa/3.0/) (“CC BY-SA”) license. [Attrribution](https://meta.wikimedia.org/wiki/Terms_of_use#7._Licensing_of_Content) using a link to the original page. Wikipedia images with attribution to authors.
- * Other related software can be found [here](https://github.com/IsraelHikingMap/Site/blob/master/README.md)
+ * Other related software can be found [here](https://github.com/IsraelHikingMap/Site/blob/main/README.md#technology-stack)
  * Great animations from Lottie animations contributors, under [Creative Commons license](https://web.archive.org/web/20210805120002/https://lottiefiles.com/page/license) dated 5-Aug-2021:
     * [Animation by Sergey Riznyk on LottieFiles](https://lottiefiles.com/18981-warm-nature-scenery-with-trees) 
     * [Animation by Denis Duarte on LottieFiles](https://lottiefiles.com/40448-select-your-language)
