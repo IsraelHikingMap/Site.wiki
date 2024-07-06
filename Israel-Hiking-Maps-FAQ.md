@@ -469,6 +469,20 @@ https://israelhiking.osm.org.il
 
 </details>
 
+<a id="איך-מנהלים-או-מפסיקים-את-המנוי"/>
+<details><summary><b>איך מנהלים או מפסיקים את המנוי?&emsp;
+<a href="#איך-מנהלים-או-מפסיקים-את-המנוי">
+  <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
+</a></b></summary><br/>
+
+הרכישה של מנוי, ההפסקה שלו והניהול שלו נעשים מול חנות האפליקציות של גוגל או אפל, על פי סוג המכשיר, ובהתאם למדיניות שלהם. 
+
+החנויות אף הכינו תעוד מפורט על הרכישה והניהול של מנויים:
+- [התעוד עבור חנות גוגל](https://support.google.com/googleplay/topic/1689236?hl=iw)
+- [התעוד עבור חנות אפל](https://support.apple.com/billing)
+
+</details>
+
 ## שימוש במשאבי המיזם באתרים ואפליקציות חיצוניים
 
 <a id="מדוע-מפות-הרסטר-הישנות-לא-מעודכנות"/>
