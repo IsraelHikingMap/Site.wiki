@@ -50,16 +50,22 @@ _נרשמים חדשים למאפבוקס יתבקשו להכנים פרטי כ�
 * פתחו את אתר [Israel Hiking Map](https://israelhiking.osm.org.il/) והכנסו לחשבון שלכם, במידת הצורך.
 * בחרו "מסלולים - מפות - שכבות" מהתפריט הראשי.
 * לחצו על "הוספת מפת בסיס".
-  * שם: `Mapbox sattelite`
-  * כתובת: `https://b.tiles.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg?access_token=<Default public token>`   
+  * שם: `Mapbox satellite`
+  * כתובת:   
+    <div dir="ltr">
+
+    `https://api.mapbox.com/v4/mapbox.satellite/{z}/{x}/{y}@2x.jpg?access_token=<Default public token>`   
+    </div>
+
     כאשר במקום `<Default public token>` רישמו את הערך שהעתקתם מאתר מאפבוקס.
-  * בשלב זה יופיע צילום לדוגמה בתחתית החלונית. אם הוא לא מופיע, בידקו שלא טעיתם בהעתקת הכתובת או ה `<Default public token>`
+  * בשלב זה יופיע צילום לדוגמה בתחתית החלונית. אם הוא לא מופיע, בידקו שלא טעיתם בהעתקת הכתובת או ברישום ה `<Default public token>` שלכם   
+    <img width="25%" src="https://github.com/user-attachments/assets/ca7d7dbc-a65b-436e-9287-0774cd10715e" />
   * זום מינימלי: `0`
   * זום מקסימלי: `19`
   * לחצו על כפתור ה `V` בתחתית החלונית.
-* כעת תופיע לכם בתפריט השכבות מפת בסיס חדשה בשם `Mapbox sattelite`.
 
-לאחר ההרשמה ניתן לראות את מצב הניצול של ההקצבה החופשית החודשית באותו [אתר מאפבוקס](https://account.mapbox.com/).   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/1304610/213997251-de774bd8-6b3c-4415-9d99-53fc61455a42.png)
+* כעת תופיע לכם בתפריט השכבות מפת בסיס חדשה בשם `Mapbox satellite`.
+* לאחר ההרשמה ניתן לראות את מצב הניצול של ההקצבה החופשית החודשית באותו [אתר מאפבוקס](https://account.mapbox.com/).   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![image](https://user-images.githubusercontent.com/1304610/213997251-de774bd8-6b3c-4415-9d99-53fc61455a42.png)
 
 </div>
