@@ -13,9 +13,9 @@
 -->
 
 ###  מפות היסטוריות 
-
+קנה המידה הוא של המפה המקורית.
 * [מפת ז'קוטן הצרפתית משנת 1818](https://israelhiking.osm.org.il/share/J4g8QljxuO) - 1:100,000, התאמה חלקית
-* [מפת PEF הבריטית משנות ה-70 של המאה ה-19](https://israelhiking.osm.org.il/share/7wQeemjl0i) - 1:63,360
+* [מפת PEF (Palestine Exploration Fund) משנת 1880](https://israelhiking.osm.org.il/share/5NRD5xfIiE) - 1:63,360
 * [מפת הנגב של ניוקומב משנת 1914](https://israelhiking.osm.org.il/share/LUYuafLDEv) - 1:125,000
 * [מפה מנדטורית משנות ה־40](https://israelhiking.osm.org.il/share/ENuFbTmOII) - 1:20,000, ללא הנגב
 * [מפה משנות ה-50](https://israelhiking.osm.org.il/share/JfYa62FwbI) - 1:100,000, מנדטורית עם תיקונים של מחלקת המדידות
