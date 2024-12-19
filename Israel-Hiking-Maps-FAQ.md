@@ -15,8 +15,10 @@
 - [תכנון מסלול בסיסי, גרף גבהים וסטטיסטיקות](https://youtu.be/gb1dp962Xag)
 - [שמירה בענן, שיתוף, קבצים](https://youtu.be/Jb7tEKzlRdk)
 - [נושאים אחרים בתפריט הראשי: אודות - מקרא, דיווח על בעיה, שפה](https://youtu.be/Oofd37y-Djg)
+- [הוספת נקודות עניין פשוטה](https://youtu.be/ObF-_cBWk3Y)
 - [נק׳ עניין ציבוריות - עריכה והוספה](https://youtu.be/EZ9jqQgpAXY)
 - [עריכת מסלול מתקדמת](https://youtu.be/yNDVfUA8y3o)
+- [עריכת מפה בסיסית](https://www.youtube.com/watch?v=yFTY6GcoGJQ)
 - [עריכת המפה ע״פ הקלטה](https://youtu.be/DV1v_LqPoac)
 
 #### הקלטה של מפגש היכרות עם הפרוייקט בזום<a href="#הקלטה-של-מפגש-היכרות-עם-הפרוייקט-בזום"><img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" /></a>
