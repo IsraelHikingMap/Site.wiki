@@ -6,11 +6,7 @@
 
 ### מפות עדכניות
 * [מפת OSM סטנדרטית](https://israelhiking.osm.org.il/share/nB1WXlmn19) - <span dir="ltr">© OpenStreetMap contributors</span>
-* [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
-* [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
-<!-- OpenTopoMap now uses `strict-origin-when-cross-origin` CORS policy
 * [מפת OpenTopoMap](https://israelhiking.osm.org.il/share/SNWnAbpEJ1) - <span dir="ltr">Map data: © OpenStreetMap contributors, SRTM | Map display: © [OpenTopoMap](https://opentopomap.org/about) (CC-BY-SA)</span>
--->
 
 ###  מפות היסטוריות 
 קנה המידה הוא של המפה המקורית.
@@ -35,6 +31,11 @@
 * [זיהום אור NASA light pollution 2010](https://israelhiking.osm.org.il/share/Eyu12ERcLE)
 * [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/QyoHN7nQe0) - גזרת התעלה במלחמת יום הכיפורים
 * [מפת שבילים מונגשים](https://israelhiking.osm.org.il/share/oquCMGmi2X)
+
+### המפות הישנות שלנו
+המפות הישנות שלנו מעודכנות לאפריל 2024 ולא יתעדכנו יותר בגלל מגבלות של הטכנולוגיה שייצרה אותן.
+* [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
+* [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
 
 שכבות נוספות ניתן למצוא [כאן](https://qms.nextgis.com/) - יש לחפש tms, את הקישור יש לרשום בשורת הכתובת כאשר מוסיפים שכבה חדשה.
 
