@@ -6,6 +6,8 @@ In order to add a new language the following changes need to be made:
 4. Upload a `lang.json` file for the relevant language
 5. Add the relevant language and translation to Google and Apple stores
 
+Example PR can be found here: https://github.com/IsraelHikingMap/Site/pull/2120
+
 ## Adding new text to the site
 In order to enable translation of the site to different languages, text that appears on the screen should never be hard coded.
 
