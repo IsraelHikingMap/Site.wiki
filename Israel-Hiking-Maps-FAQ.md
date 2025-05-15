@@ -574,11 +574,11 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
 </a></b></summary><br/>
 
 קוד האתר, האפליקציה והמפות עצמן משוחררים תחת רשיון CC BY-NC-SA 3.0. לשימוש מסחרי יש לפנות למחברים. אנחנו משתמשים במידע מ OpenStreetMap כפוף לרשיון ODbL. 
-ניתן להציג את המפה בתוך אתרים אחרים, בתאום עם המחברים, ע“י יצירת שיתוף וההכנסתו לקוד הבא: 
+ניתן להציג את המפה בתוך אתרים אחרים, בתאום עם המחברים, ע“י יצירת שיתוף והעתקה של הקישור שלו לתוך קוד הבא: 
 
-<pre dir="ltr"><code>&lt;iframe src='https://israelhiking.osm.org.il/share/YOUR CLOUD SAVE GOES HERE'
-        width='800' height='500' frameborder='5' scrolling='no'&gt;
-&lt;/iframe&gt;
+<pre><code dir="ltr">
+
+<iframe src='YOUR CLOUD SAVE LINK GOES HERE' width='800' height='500' frameborder='5' scrolling='no'/>
 </code></pre>
 
 ניתן לשלוט בגודל חלון התצוגה ומאפייניו בעזרת הקוד.
