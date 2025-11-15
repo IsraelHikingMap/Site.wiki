@@ -601,7 +601,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל על ידי [4cast LTD](https://4cast-solutions.com/). קבצים בפורמט hgt זמינים [בגיטהב של המפה](/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER).
+נתוני הגובה שבהם אנחנו משתמשים פתוחים לשימוש חופשי. הנתונים מבוססים על מידע של ASTER ועברו התאמה לישראל על ידי [4cast LTD](https://4cast-solutions.com/). קבצי SRTM-1, עם רזולוציה של כ-30 מטר, זמינים [בגיטהב של המפה](/IsraelHikingMap/Map/tree/master/Cache/Rasters/ASTER).
 </details>
 
 ## עריכת המפה
