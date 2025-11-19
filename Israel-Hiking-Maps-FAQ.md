@@ -563,8 +563,8 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-לא. המפות החדשות שלנו ווקטוריות אך הפורמט שלהן לא מתאים למכשירי גארמין חדשים.
-ישנן חלופות אחרות מבוססות OSM:[המפות ההולנדיות החופשיות](http://garmin.openstreetmap.nl/), [מפות הטיול בתשלום של גארמין](https://buy.garmin.com/en-US/US/p/688708) (כולל סמ"ש), ומפות האופניים של [Trailforks](https://www.trailforks.com/tools/garminmaps/), אבל הן אינן קשורות אלינו.
+לא. המפות שלנו הן ווקטוריות אך הפורמט שלהן לא מתאים למכשירי גרמין.
+ישנן חלופות אחרות מבוססות OSM: [המפות החופשיות של bbike.org](https://garmin.bbbike.org/), [מפות הטיול בתשלום של גארמין](https://www.garmin.com/en-US/p/893561/), [והמפות (בתשלום?) של Trailforks](https://www.trailforks.com/tools/garminmaps/), אבל הן אינן קשורות אלינו.
 </details>
 
 <a id="איך-ניתן-להשתמש-במפות-באתרים-ובמיזמים-אחרים"/>
