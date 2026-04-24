@@ -42,12 +42,16 @@
 * [מפת קוד בט"ש "סיריוס"](https://israelhiking.osm.org.il/share/QyoHN7nQe0) - גזרת התעלה במלחמת יום הכיפורים
 * [מפה גיאולוגית של המכון הגיאולוגי לישראל](https://israelhiking.osm.org.il/share/RkaIO3054Z)
 --->
-### המפות הישנות שלנו
-המפות הישנות שלנו מעודכנות לאפריל 2024 ולא יתעדכנו יותר בגלל מגבלות של הטכנולוגיה שייצרה אותן.
-* [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
-* [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
 
-שכבות נוספות ניתן למצוא [ברשימת שרותי ה TMS של NextGIS](https://qms.nextgis.com/?type=tms) את URL יש להעתיק אל שורת הכתובת כאשר מוסיפים שכבה חדשה.
+### מאגר מפות ושכבות עולמי
+מפות ושכבות נוספות ניתן למצוא [ברשימת שרותי ה TMS של NextGIS](https://qms.nextgis.com/?type=tms). את ה-URL של המפה הרצויה יש להעתיק אל שורת הכתובת כאשר מוסיפים שכבה חדשה.
+
+### המפות הישנות שלנו
+המפות הישנות שלנו מעודכנות לאפריל 2024 ולא תעודכנה יותר בגלל מגבלות של הטכנולוגיה שייצרה אותן.
+| קישור למאפיק | קישור ל IHM |
+|:-:|:-:|
+| [מפת הטיולים הישנה](https://mapeak.com/layer?key=%D7%9E%D7%A4%D7%AA%20%D7%94%D7%98%D7%99%D7%95%D7%9C%D7%99%D7%9D%20%D7%94%D7%99%D7%A9%D7%A0%D7%94&address=https%253A%252F%252Fisraelhiking.osm.org.il%252FTiles%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=16&minzoom=7&opacity=undefined&isoverlay=false) | [מפת הטיולים הישנה](https://israelhiking.osm.org.il/share/sVhyAyxL1V)
+| [מפת האופניים הישנה](https://mapeak.com/layer?key=%D7%9E%D7%A4%D7%AA%20%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D%20%D7%94%D7%99%D7%A9%D7%A0%D7%94&address=https%253A%252F%252Fisraelhiking.osm.org.il%252FHebrew%252FmtbTiles%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=16&minzoom=7&opacity=undefined&isoverlay=false) | [מפת האופניים הישנה](https://israelhiking.osm.org.il/share/Jto5fgm4WU)
 
 ## צילומי לווין של מאפבוקס
 צילומי הלווין של מאפבוקס נותנים רזולוציה טובה יותר מתצלומי הלווין החופשיים הזמינים באפליקציה ובאתר. תצלומים אלו זמינים בעורך המפות של OSM אבל לא ניתן להשתמש בהם בחופשיות לצרכים אחרים.
