@@ -132,7 +132,7 @@ https://israelhiking.osm.org.il
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-[כאן](https://github.com/IsraelHikingMap/Site/wiki/Custom-maps-for-Israel-Hiking-Map) יש רשימת מפות מוכנות לשימוש אישי.
+[כאן](https://github.com/IsraelHikingMap/Site/wiki/Custom-maps) יש רשימת מפות מוכנות לשימוש אישי.
 
 על הוספת מפות משלכם יש הסבר ב[סרטון הזה](https://www.facebook.com/guy.shakhar/videos/g.994960670559126/10155149159389589/?type=2&theater)
 </details>
