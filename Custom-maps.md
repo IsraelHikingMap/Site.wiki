@@ -8,13 +8,13 @@
 ### מפות עדכניות
 
 | קישור למאפיק | קישור ל IHM | <div align="center"> פרטים </div>|
-:-:|:-:|:--|
+|:-:|:-:|:--|
 | [מפת OSM סטנדרטית](https://mapeak.com/layer?key=Jacotin&address=https%253A%252F%252Fwmts.oldmapsonline.org%252Fmaps%252Fab22683e-cd86-5d42-b4e6-1a016316e5a2%252F2025-10-18T22%253A55%253A02.840Z%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png%253Fkey%253DWUmpahZuRLejDO63aV8U&maxzoom=16&minzoom=10&opacity=1&isoverlay=false) | [מפת OSM סטנדרטית](https://israelhiking.osm.org.il/share/nB1WXlmn19) | <span dir="ltr">© OpenStreetMap contributors</span> |
 | [מפת OpenTopoMap](https://mapeak.com/layer?key=OpenTopoMaps&address=https%253A%252F%252Fb.tile.opentopomap.org%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=15&minzoom=1&opacity=1&isoverlay=false) | [מפת OpenTopoMap](https://israelhiking.osm.org.il/share/SNWnAbpEJ1) | <span dir="ltr">Map data: © OpenStreetMap contributors, SRTM <br> Map display: © [OpenTopoMap](https://opentopomap.org/about) (CC-BY-SA)</span>
 
 ###  מפות היסטוריות
 | קישור למאפיק | קישור ל IHM | <div align="center">פרטים</div> | קנה מידה מקורי
-| :-:|:-:|--:|---|
+|:-:|:-:|--:|---|
 | [מפת ז'קוטן (Jacotin)](https://israelhiking.osm.org.il/share/DfnIR0A4UP) | [מפת ז'קוטן (Jacotin)](https://israelhiking.osm.org.il/share/DfnIR0A4UP) | מפה צרפתית משנת 1818, התאמה חלקית | 1:100,000
 [מפת PEF](https://mapeak.com/layer?key=PEF%201880&address=https%253A%252F%252Fisraelhiking.osm.org.il%252Fvector%252Fdata%252FPEF_1880%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.jpg&maxzoom=14&minzoom=8&opacity=1&isoverlay=false) | [מפת PEF](https://israelhiking.osm.org.il/share/5NRD5xfIiE) | מפת Palestine Exploration Fund משנת 1880 | 1:63,360
 | [מפת ניוקומב (Newcombe)](https://mapeak.com/layer?key=%D7%9E%D7%A4%D7%AA%20%D7%94%D7%A0%D7%92%D7%91%20%D7%A9%D7%9C%20%D7%A0%D7%99%D7%95%D7%A7%D7%95%D7%9E%D7%91%201921%201:250k&address=https%253A%252F%252Fisraelhiking.osm.org.il%252Fvector%252Fdata%252FNewcombe%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=13&minzoom=7&opacity=1&isoverlay=false) | [מפת ניוקומב (Newcombe)](https://israelhiking.osm.org.il/share/HnjU09ZFqZ) | מפת הנגב משנת 1921 | 1:250,000
@@ -22,11 +22,13 @@
 | [מפה מנדטורית מתוקנת](https://mapeak.com/layer?key=%D7%9E%D7%A0%D7%93%D7%98%D7%95%D7%A8%D7%99%D7%AA%20%D7%9E%D7%AA%D7%95%D7%A7%D7%A0%D7%AA%201:100k%201950s%20palopenmaps&address=https%253A%252F%252Fpalopenmaps.org%252Ftiles%252Fpal100k-1950s%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.jpg&maxzoom=15&minzoom=7&opacity=1&isoverlay=false) | [מפה מנדטורית מתוקנת](https://israelhiking.osm.org.il/share/JfYa62FwbI) | עם תיקונים משנות ה-50 | 1:100,000
 
 ###  מפות תעופה - באדיבות אתר [flight-maps](https://flight-maps.com/)
-* [מפת גובה נמוך לתעופה הספורטיבית](https://israelhiking.osm.org.il/share/mbJNjivOCH)
-* [מפת נתיבי תובלה נמוכים](https://israelhiking.osm.org.il/share/7dwPLdaOhR)
-* [נתיבי ATS](https://israelhiking.osm.org.il/share/9acEp0hbiQ)
-* [מפת דאיית מרחק](https://israelhiking.osm.org.il/share/c2EXDee7X0)
-* [מפת נתיבי מסוקים](https://israelhiking.osm.org.il/share/aaZEV3HRH4)
+| קישור למאפיק | קישור ל IHM |
+|:-:|:-:|
+| [מפת גובה נמוך לתעופה הספורטיבית](https://mapeak.com/layer?key=Israel%20Low%20Altitude%20Routes&address=https%253A%252F%252Fflight-maps.com%252Ftiles%252Fla%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=13&minzoom=6&opacity=undefined&isoverlay=false) | [מפת גובה נמוך לתעופה הספורטיבית](https://israelhiking.osm.org.il/share/mbJNjivOCH) 
+| [מפת נתיבי תובלה נמוכים](https://mapeak.com/layer?key=CVFR&address=https%253A%252F%252Fflight-maps.com%252Ftiles%252Fcvfr%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=12&minzoom=5&opacity=undefined&isoverlay=false) | [מפת נתיבי תובלה נמוכים](https://israelhiking.osm.org.il/share/7dwPLdaOhR)
+| [נתיבי ATS](https://mapeak.com/layer?key=IFR&address=https%253A%252F%252Fflight-maps.com%252Ftiles%252Fifr%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=11&minzoom=6&opacity=undefined&isoverlay=false) | [נתיבי ATS](https://israelhiking.osm.org.il/share/9acEp0hbiQ)
+| [מפת דאיית מרחק](https://mapeak.com/layer?key=Israel%20Gliding&address=https%253A%252F%252Fflight-maps.com%252Ftiles%252Fgliding%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=13&minzoom=6&opacity=undefined&isoverlay=false) | [מפת דאיית מרחק](https://israelhiking.osm.org.il/share/c2EXDee7X0)
+| [מפת נתיבי מסוקים](https://mapeak.com/layer?key=Helicopters&address=https%253A%252F%252Fflight-maps.com%252Ftiles%252Fil-hel%252F%257Bz%257D%252F%257Bx%257D%252F%257By%257D.png&maxzoom=13&minzoom=7&opacity=undefined&isoverlay=false) | [מפת נתיבי מסוקים](https://israelhiking.osm.org.il/share/aaZEV3HRH4)
 
 ### שכבות שקופות
 
