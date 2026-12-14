@@ -573,7 +573,7 @@ Galileo ,Gaia GPS ו-MotionX מאפשרים התקנה של מפות בהתאמ�
   <img height="16" width="16" src="https://raw.githubusercontent.com/feathericons/feather/master/icons/link.svg" />
 </a></b></summary><br/>
 
-קוד האתר, האפליקציה והמפות עצמן משוחררים תחת רשיון CC BY-NC-SA 3.0. לשימוש מסחרי יש לפנות למחברים. אנחנו משתמשים במידע מ OpenStreetMap כפוף לרשיון ODbL. 
+כל הזכויות שמורות. לשימוש במפות יש לפנות למחברים. אנחנו משתמשים במידע מ OpenStreetMap כפוף לרשיון ODbL.
 ניתן להציג את המפה בתוך אתרים אחרים, בתאום עם המחברים, ע“י יצירת שיתוף והעתקה של הקישור שלו לתוך קוד הבא: 
 
 <pre><code dir="ltr">
